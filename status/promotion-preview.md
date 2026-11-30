@@ -1,13 +1,13 @@
 # Promotion preview
 
-- candidate records reviewed: 8811
-- deterministic review candidates (score ≥ 6): 2836
-- high-confidence review candidates (score ≥ 8): 585
-- likely credential identities: 1443
-- learning-content signals: 6030
-- issuer/provider groups: 99 (top 99 shown)
+- candidate records reviewed: 9017
+- deterministic review candidates (score ≥ 6): 2884
+- high-confidence review candidates (score ≥ 8): 584
+- likely credential identities: 1490
+- learning-content signals: 6188
+- issuer/provider groups: 102 (top 100 shown)
 - rows shown: 500
-- catalog SHA-256: `74fa79355dcbfc13e4f348a25e6da09bf093a374867ee566c914ace524af131d`
+- catalog SHA-256: `e9eb63107fe381982317ac4980850f48b2b772777d157d88cbf5437b5ed06fa4`
 
 This report is advisory only. It never changes catalog records, Evidence Status, or free status.
 Credential-language and learning-content heuristics affect triage only; they are not proof of credential identity.
@@ -20,59 +20,59 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | Provider | Official host | Candidates | Reviewable | High-confidence | Likely credential | Learning signal | Uncertain |
 |---|---|---:|---:|---:|---:|---:|---:|
 | Vercel | vercel.com | 371 | 281 | 26 | 0 | 115 | 256 |
-| Cloud Security Alliance | cloudsecurityalliance.org | 237 | 173 | 53 | 46 | 97 | 94 |
+| Cloud Security Alliance | cloudsecurityalliance.org | 236 | 172 | 53 | 46 | 96 | 94 |
 | Hack The Box | academy.hackthebox.com | 364 | 122 | 23 | 33 | 240 | 91 |
 | PortSwigger | portswigger.net | 124 | 118 | 67 | 103 | 8 | 13 |
 | Atlassian | community.atlassian.com | 194 | 101 | 70 | 85 | 105 | 4 |
 | Jira Service Management | community.atlassian.com | 194 | 101 | 70 | 85 | 105 | 4 |
-| Oracle | www.oracle.com | 119 | 90 | 19 | 33 | 30 | 56 |
+| Oracle | www.oracle.com | 120 | 91 | 19 | 33 | 30 | 57 |
+| Cloud Native Computing Foundation | www.cncf.io | 352 | 91 | 1 | 129 | 222 | 1 |
+| CNCF | www.cncf.io | 352 | 91 | 1 | 129 | 222 | 1 |
 | AWS | aws.amazon.com | 311 | 84 | 38 | 69 | 232 | 10 |
-| Cloud Native Computing Foundation | www.cncf.io | 311 | 78 | 1 | 111 | 199 | 1 |
-| CNCF | www.cncf.io | 311 | 78 | 1 | 111 | 199 | 1 |
-| PECB | pecb.com | 88 | 75 | 4 | 12 | 14 | 62 |
-| edX | www.edx.org | 121 | 73 | 4 | 16 | 97 | 8 |
+| PECB | pecb.com | 105 | 76 | 3 | 11 | 32 | 62 |
+| edX | www.edx.org | 121 | 73 | 3 | 16 | 97 | 8 |
 | Scrum Alliance | www.scrumalliance.org | 90 | 67 | 0 | 21 | 36 | 33 |
-| Coursera | www.coursera.org | 101 | 66 | 18 | 54 | 43 | 4 |
+| Coursera | www.coursera.org | 102 | 66 | 19 | 52 | 46 | 4 |
 | EIT Health | eithealth.eu | 69 | 62 | 22 | 25 | 15 | 29 |
 | RЭД СОФТ | education.red-soft.ru | 123 | 56 | 0 | 0 | 67 | 56 |
 | Splunk | www.splunk.com | 279 | 55 | 0 | 64 | 199 | 16 |
 | PTC | www.ptc.com | 51 | 51 | 9 | 3 | 0 | 48 |
-| Fortinet | www.fortinet.com | 326 | 51 | 2 | 23 | 276 | 27 |
-| ITU Academy | academy.itu.int | 125 | 51 | 0 | 0 | 74 | 51 |
+| ITU Academy | academy.itu.int | 124 | 51 | 0 | 0 | 73 | 51 |
 | Palo Alto Networks | www.paloaltonetworks.com | 59 | 50 | 5 | 7 | 17 | 35 |
+| Fortinet | www.fortinet.com | 325 | 50 | 2 | 23 | 276 | 26 |
 | Altium | www.altium.com | 91 | 44 | 4 | 2 | 49 | 40 |
 | Python Institute | pythoninstitute.org | 44 | 43 | 14 | 43 | 1 | 0 |
-| ISACA | www.isaca.org | 82 | 42 | 2 | 29 | 49 | 4 |
-| NVIDIA | www.nvidia.com | 258 | 42 | 0 | 58 | 196 | 4 |
+| ISACA | www.isaca.org | 81 | 42 | 2 | 29 | 48 | 4 |
+| NVIDIA | www.nvidia.com | 261 | 42 | 0 | 58 | 199 | 4 |
 | ETSI | www.etsi.org | 57 | 41 | 0 | 2 | 16 | 39 |
 | Dassault Systèmes | www.3ds.com | 42 | 39 | 14 | 2 | 3 | 37 |
 | Juniper Networks | networking-training.hpe.com | 43 | 39 | 6 | 8 | 4 | 31 |
-| Class Central | www.classcentral.com | 114 | 33 | 13 | 5 | 84 | 25 |
+| Class Central | www.classcentral.com | 114 | 35 | 13 | 7 | 82 | 25 |
 | PagerDuty | www.pagerduty.com | 48 | 32 | 14 | 8 | 20 | 20 |
 | Red Hat | www.redhat.com | 230 | 31 | 0 | 42 | 179 | 9 |
 | Snowflake | learn.snowflake.com | 216 | 30 | 14 | 19 | 196 | 1 |
 | USGS | www.usgs.gov | 30 | 30 | 4 | 0 | 0 | 30 |
-| FutureLearn | www.futurelearn.com | 165 | 30 | 3 | 9 | 146 | 10 |
-| OpenAI Academy | academy.openai.com | 37 | 27 | 0 | 0 | 9 | 28 |
+| FutureLearn | www.futurelearn.com | 171 | 30 | 3 | 9 | 152 | 10 |
+| Kubernetes | kubernetes.io | 64 | 28 | 0 | 28 | 36 | 0 |
 | ISC2 | www.isc2.org | 26 | 26 | 15 | 25 | 0 | 1 |
 | JetBrains Academy | www.jetbrains.com | 32 | 26 | 5 | 0 | 14 | 18 |
 | NI | www.ni.com | 39 | 26 | 2 | 4 | 19 | 16 |
-| Kubernetes | kubernetes.io | 61 | 25 | 0 | 25 | 36 | 0 |
+| OpenAI Academy | academy.openai.com | 34 | 26 | 0 | 0 | 8 | 26 |
 | Raspberry Pi Foundation | training-hub.raspberrypi.org | 104 | 22 | 0 | 23 | 81 | 0 |
 | MIT OpenCourseWare | ocw.mit.edu | 126 | 21 | 1 | 9 | 98 | 19 |
+| JFrog | academy.jfrog.com | 39 | 20 | 0 | 7 | 21 | 11 |
+| JFrog Academy | academy.jfrog.com | 39 | 20 | 0 | 7 | 21 | 11 |
 | FAO eLearning Academy | elearning.fao.org | 80 | 19 | 4 | 8 | 70 | 2 |
 | Hugging Face | huggingface.co | 278 | 17 | 0 | 13 | 263 | 2 |
 | Linux Professional Institute | www.lpi.org | 18 | 16 | 4 | 13 | 2 | 3 |
 | Tableau | www.tableau.com | 51 | 16 | 1 | 13 | 36 | 2 |
 | Databricks | www.databricks.com | 78 | 15 | 2 | 19 | 59 | 0 |
-| WHO Academy | www.who.int | 23 | 15 | 0 | 0 | 14 | 9 |
-| JFrog | academy.jfrog.com | 30 | 13 | 0 | 3 | 16 | 11 |
-| JFrog Academy | academy.jfrog.com | 30 | 13 | 0 | 3 | 16 | 11 |
+| WHO Academy | www.who.int | 21 | 14 | 0 | 0 | 12 | 9 |
 | BSI | www.bsigroup.com | 25 | 12 | 1 | 8 | 13 | 4 |
 | UN CC:Learn | unccelearn.org | 255 | 12 | 0 | 12 | 242 | 1 |
 | ISC2 Learning | www.isc2.org | 94 | 12 | 0 | 15 | 78 | 1 |
-| SANS Institute | www.sans.org | 38 | 11 | 1 | 0 | 35 | 3 |
-| Esri | www.esri.com | 96 | 11 | 0 | 15 | 80 | 1 |
+| SANS Institute | www.sans.org | 46 | 11 | 1 | 0 | 43 | 3 |
+| Esri | www.esri.com | 103 | 11 | 0 | 15 | 87 | 1 |
 | EIT Manufacturing | www.eit.europa.eu | 9 | 9 | 3 | 0 | 0 | 9 |
 | EIT Climate-KIC | www.climate-kic.org | 11 | 8 | 0 | 0 | 4 | 7 |
 | Rohde & Schwarz | www.rohde-schwarz.com | 8 | 7 | 0 | 0 | 1 | 7 |
@@ -92,32 +92,33 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | HashiCorp | developer.hashicorp.com | 3 | 3 | 2 | 3 | 0 | 0 |
 | Neo4j | graphacademy.neo4j.com | 22 | 3 | 1 | 3 | 19 | 0 |
 | Microsoft | learn.microsoft.com | 13 | 3 | 1 | 3 | 10 | 0 |
-| Unity | learn.unity.com | 51 | 2 | 2 | 0 | 49 | 2 |
+| Нетология | netology.ru | 3 | 3 | 0 | 0 | 0 | 3 |
+| Unity | learn.unity.com | 59 | 2 | 2 | 0 | 57 | 2 |
 | Chainlink | docs.chain.link | 2 | 2 | 1 | 2 | 0 | 0 |
 | Linux Foundation | training.linuxfoundation.org | 298 | 2 | 0 | 13 | 285 | 0 |
 | Linux Foundation Training | training.linuxfoundation.org | 298 | 2 | 0 | 13 | 285 | 0 |
 | Looker / Google | docs.cloud.google.com | 141 | 2 | 0 | 2 | 139 | 0 |
 | Salesforce Trailhead | trailhead.salesforce.com | 32 | 2 | 0 | 32 | 0 | 0 |
+| OpenSSF | openssf.org | 14 | 2 | 0 | 1 | 13 | 0 |
 | OpenTelemetry | opentelemetry.io | 9 | 2 | 0 | 2 | 6 | 1 |
 | FAO eLearning Academy | openknowledge.fao.org | 4 | 2 | 0 | 0 | 4 | 0 |
 | Qlik | learning.qlik.com | 3 | 2 | 0 | 2 | 1 | 0 |
 | PyTorch | pytorch.org | 2 | 2 | 0 | 1 | 1 | 0 |
 | Web3 Foundation | web3.foundation | 2 | 2 | 0 | 0 | 0 | 2 |
 | COMSOL | www.comsol.com | 320 | 1 | 0 | 0 | 319 | 1 |
-| OpenSSF | openssf.org | 13 | 1 | 0 | 0 | 13 | 0 |
+| EIT Digital | 28digital.eu | 1 | 1 | 0 | 0 | 1 | 0 |
 | Google Cloud | www.skills.google | 1 | 1 | 0 | 1 | 0 | 0 |
 | Lattice Semiconductor | www.latticesemi.com | 1 | 1 | 0 | 0 | 1 | 0 |
 | NASA | www.nasa.gov | 1 | 1 | 0 | 0 | 0 | 1 |
-| Открытое образование | openedu.ru | 185 | 0 | 0 | 0 | 185 | 0 |
+| Открытое образование | openedu.ru | 240 | 0 | 0 | 0 | 240 | 0 |
 | 1C | 1c.ru | 66 | 0 | 0 | 0 | 66 | 0 |
 | fast.ai | course.fast.ai | 56 | 0 | 0 | 0 | 56 | 0 |
 | Eclipse Foundation | www.eclipse.org | 39 | 0 | 0 | 0 | 39 | 0 |
 | RISC-V International | riscv.org | 21 | 0 | 0 | 0 | 21 | 0 |
 | The Carpentries | carpentries.org | 4 | 0 | 0 | 0 | 4 | 0 |
 | Dassault Aviation | www.dassault-aviation.com | 1 | 0 | 0 | 0 | 1 | 0 |
+| Grafana Labs | grafana.com | 1 | 0 | 0 | 0 | 1 | 0 |
 | OWASP | owasp.org | 1 | 0 | 0 | 0 | 1 | 0 |
-| OWASP Foundation | owasp.org | 1 | 0 | 0 | 0 | 1 | 0 |
-| Prometheus | prometheus.io | 1 | 0 | 0 | 0 | 1 | 0 |
 
 ## Candidate records
 
@@ -405,7 +406,6 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | 9 | high-confidence review candidate | likely credential identity | Palo Alto Networks | Certification Portfolio | official-page-extraction | heading | https://www.paloaltonetworks.com/services/education/certification | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | Palo Alto Networks | Palo Alto Networks Certification Program Empowering those who protect our digital way of life | official-page-extraction | heading | https://www.paloaltonetworks.com/services/education/certification | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PECB | Certification | official-page-extraction | heading | https://pecb.com/en/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
-| 9 | high-confidence review candidate | likely credential identity | PECB | Certification | official-page-extraction | heading | https://pecb.com/en/skills | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PECB | Get Certified | official-page-extraction | heading | https://pecb.com/en/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | "Overall my experience was totally crazy fun, I don't think I've ever taken an exam like this since the OSCP. It was always a wild ride and one of the most enjoyable." | official-page-extraction | heading | https://portswigger.net/web-security/certification/how-it-works | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | A web security certification , from the makers of Burp Suite | official-page-extraction | heading | https://portswigger.net/web-security/certification | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
@@ -538,7 +538,6 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | 8 | high-confidence review candidate | learning-content signal | Cloud Security Alliance | Training, certificates, and educational resources based on CSA’s vendor-neutral research. | official-page-extraction | heading | https://cloudsecurityalliance.org/education/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
 | 8 | high-confidence review candidate | learning-content signal | Coursera | Is a Coursera certificate worth it? | official-page-extraction | heading | https://www.coursera.org/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
 | 8 | high-confidence review candidate | learning-content signal | Databricks | Dive in and explore a world of Databricks resources — at your fingertips. You’ll find training and certification, upcoming events, helpful documentation and more. | official-page-extraction | heading | https://www.databricks.com/learn | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
-| 8 | high-confidence review candidate | learning-content signal | edX | Professional Cloud Architect Renewal Exam Google Cloud Professional Certificate 4 courses | official-page-extraction | anchor | https://www.edx.org/certificates/professional-certificate/googlecloud-professional-cloud-architect-renewal-exam | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
 | 8 | high-confidence review candidate | learning-content signal | Jira Service Management | Earn the Atlassian Cloud Fundamentals certificate | official-page-extraction | heading | https://community.atlassian.com/learning/catalog | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
 | 8 | high-confidence review candidate | learning-content signal | Jira Service Management | Earn the Jira Service Management with AI Fundamentals certificate | official-page-extraction | heading | https://community.atlassian.com/learning/catalog?product=Rovo | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
 | 8 | high-confidence review candidate | learning-content signal | Jira Service Management | Earn the Jira Service Management with AI Fundamentals certificate | official-page-extraction | heading | https://community.atlassian.com/learning/catalog?product=Jira+Service+Management | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
@@ -548,7 +547,7 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | 8 | high-confidence review candidate | learning-content signal | Jira Service Management | Earn the Rovo Fundamentals certificate | official-page-extraction | heading | https://community.atlassian.com/learning/catalog | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
 | 8 | high-confidence review candidate | learning-content signal | Oracle | Certification guidelines and policies | official-page-extraction | heading | https://www.oracle.com/education/certification/exam-prep/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
 | 8 | high-confidence review candidate | learning-content signal | PagerDuty | PDU Presents: Incident Management Framework Training, a Free Certification Event | official-page-extraction | heading | https://www.pagerduty.com/resources/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
-| 8 | high-confidence review candidate | learning-content signal | PECB | Skills Course Certificate | official-page-extraction | heading | https://pecb.com/en/skills | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
+| 8 | high-confidence review candidate | learning-content signal | PECB | Complete the course and pass the exam | official-page-extraction | heading | https://pecb.com/en/skills | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
 | 8 | high-confidence review candidate | learning-content signal | PortSwigger | If a new topic is added to the Web Security Academy, will it be on the exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
 | 8 | high-confidence review candidate | learning-content signal | QGIS | Become a QGIS certified training organisation Â¶ | official-page-extraction | heading | https://www.qgis.org/community/certification/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
 | 8 | high-confidence review candidate | learning-content signal | Snowflake | Badge 1: Data Warehousing Workshop | official-page-extraction | heading | https://learn.snowflake.com/en/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
@@ -573,6 +572,7 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | 8 | high-confidence review candidate | likely credential identity | Cloud Security Alliance | Digital Badges | official-page-extraction | anchor | https://cloudsecurityalliance.org/education/digital-badges/ | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
 | 8 | high-confidence review candidate | likely credential identity | CNCF | Certified Kubernetes Administrator (CKA) exam | official-page-extraction | anchor | https://www.cncf.io/certification/expert/ | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
 | 8 | high-confidence review candidate | likely credential identity | Coursera | AAPC Medical Biller Professional Certificate | official-page-extraction | anchor | https://www.coursera.org/professional-certificates/aapc-medical-biller | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
+| 8 | high-confidence review candidate | likely credential identity | Coursera | Certified Associate in Project Management (CAPM)Â® Exam | official-page-extraction | anchor | https://www.coursera.org/specializations/pearson-certified-associate-in-project-management-capm-exam | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
 | 8 | high-confidence review candidate | likely credential identity | Coursera | Certified Business Analysis Professionalâ¢ Exam Prep (CBAPÂ®) | official-page-extraction | anchor | https://www.coursera.org/specializations/certified-business-analysis-professional-cbap | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
 | 8 | high-confidence review candidate | likely credential identity | Coursera | Google Cybersecurity Professional Certificate | official-page-extraction | anchor | https://www.coursera.org/professional-certificates/google-cybersecurity | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
 | 8 | high-confidence review candidate | likely credential identity | Coursera | Google Data Analytics Professional Certificate | official-page-extraction | anchor | https://www.coursera.org/professional-certificates/google-data-analytics | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
@@ -623,3 +623,4 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | 8 | high-confidence review candidate | uncertain credential identity | Class Central | Artificial Intelligence (AI) Education for Teachers | official-page-extraction | heading | https://www.classcentral.com/subject/education | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |
 | 8 | high-confidence review candidate | uncertain credential identity | Class Central | Disability Inclusion in Education: Building Systems of Support | official-page-extraction | heading | https://www.classcentral.com/subject/education | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |
 | 8 | high-confidence review candidate | uncertain credential identity | Class Central | Education & Teaching topics | official-page-extraction | heading | https://www.classcentral.com/subject/education | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |
+| 8 | high-confidence review candidate | uncertain credential identity | Class Central | Master of Education in Advanced Teaching (M.Ed.) Online Degree | official-page-extraction | heading | https://www.classcentral.com/subject/education | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |

@@ -1,13 +1,13 @@
 {
   "schema_version": "1.3",
-  "catalog_sha256": "74fa79355dcbfc13e4f348a25e6da09bf093a374867ee566c914ace524af131d",
-  "candidate_records": 8811,
-  "reviewable": 2836,
-  "high_confidence": 585,
-  "likely_credential_identity": 1443,
-  "learning_content_signals": 6030,
-  "provider_count": 99,
-  "providers_shown": 99,
+  "catalog_sha256": "e9eb63107fe381982317ac4980850f48b2b772777d157d88cbf5437b5ed06fa4",
+  "candidate_records": 9017,
+  "reviewable": 2884,
+  "high_confidence": 584,
+  "likely_credential_identity": 1490,
+  "learning_content_signals": 6188,
+  "provider_count": 102,
+  "providers_shown": 100,
   "rows_shown": 500,
   "advisory_only": true,
   "auto_promotion": false,
@@ -25,11 +25,11 @@
     {
       "organization": "Cloud Security Alliance",
       "host": "cloudsecurityalliance.org",
-      "candidate_records": 237,
-      "reviewable": 173,
+      "candidate_records": 236,
+      "reviewable": 172,
       "high_confidence": 53,
       "likely_credential_identity": 46,
-      "learning_content_signals": 97,
+      "learning_content_signals": 96,
       "uncertain_credential_identity": 94
     },
     {
@@ -75,12 +75,32 @@
     {
       "organization": "Oracle",
       "host": "www.oracle.com",
-      "candidate_records": 119,
-      "reviewable": 90,
+      "candidate_records": 120,
+      "reviewable": 91,
       "high_confidence": 19,
       "likely_credential_identity": 33,
       "learning_content_signals": 30,
-      "uncertain_credential_identity": 56
+      "uncertain_credential_identity": 57
+    },
+    {
+      "organization": "Cloud Native Computing Foundation",
+      "host": "www.cncf.io",
+      "candidate_records": 352,
+      "reviewable": 91,
+      "high_confidence": 1,
+      "likely_credential_identity": 129,
+      "learning_content_signals": 222,
+      "uncertain_credential_identity": 1
+    },
+    {
+      "organization": "CNCF",
+      "host": "www.cncf.io",
+      "candidate_records": 352,
+      "reviewable": 91,
+      "high_confidence": 1,
+      "likely_credential_identity": 129,
+      "learning_content_signals": 222,
+      "uncertain_credential_identity": 1
     },
     {
       "organization": "AWS",
@@ -93,33 +113,13 @@
       "uncertain_credential_identity": 10
     },
     {
-      "organization": "Cloud Native Computing Foundation",
-      "host": "www.cncf.io",
-      "candidate_records": 311,
-      "reviewable": 78,
-      "high_confidence": 1,
-      "likely_credential_identity": 111,
-      "learning_content_signals": 199,
-      "uncertain_credential_identity": 1
-    },
-    {
-      "organization": "CNCF",
-      "host": "www.cncf.io",
-      "candidate_records": 311,
-      "reviewable": 78,
-      "high_confidence": 1,
-      "likely_credential_identity": 111,
-      "learning_content_signals": 199,
-      "uncertain_credential_identity": 1
-    },
-    {
       "organization": "PECB",
       "host": "pecb.com",
-      "candidate_records": 88,
-      "reviewable": 75,
-      "high_confidence": 4,
-      "likely_credential_identity": 12,
-      "learning_content_signals": 14,
+      "candidate_records": 105,
+      "reviewable": 76,
+      "high_confidence": 3,
+      "likely_credential_identity": 11,
+      "learning_content_signals": 32,
       "uncertain_credential_identity": 62
     },
     {
@@ -127,7 +127,7 @@
       "host": "www.edx.org",
       "candidate_records": 121,
       "reviewable": 73,
-      "high_confidence": 4,
+      "high_confidence": 3,
       "likely_credential_identity": 16,
       "learning_content_signals": 97,
       "uncertain_credential_identity": 8
@@ -145,11 +145,11 @@
     {
       "organization": "Coursera",
       "host": "www.coursera.org",
-      "candidate_records": 101,
+      "candidate_records": 102,
       "reviewable": 66,
-      "high_confidence": 18,
-      "likely_credential_identity": 54,
-      "learning_content_signals": 43,
+      "high_confidence": 19,
+      "likely_credential_identity": 52,
+      "learning_content_signals": 46,
       "uncertain_credential_identity": 4
     },
     {
@@ -193,23 +193,13 @@
       "uncertain_credential_identity": 48
     },
     {
-      "organization": "Fortinet",
-      "host": "www.fortinet.com",
-      "candidate_records": 326,
-      "reviewable": 51,
-      "high_confidence": 2,
-      "likely_credential_identity": 23,
-      "learning_content_signals": 276,
-      "uncertain_credential_identity": 27
-    },
-    {
       "organization": "ITU Academy",
       "host": "academy.itu.int",
-      "candidate_records": 125,
+      "candidate_records": 124,
       "reviewable": 51,
       "high_confidence": 0,
       "likely_credential_identity": 0,
-      "learning_content_signals": 74,
+      "learning_content_signals": 73,
       "uncertain_credential_identity": 51
     },
     {
@@ -221,6 +211,16 @@
       "likely_credential_identity": 7,
       "learning_content_signals": 17,
       "uncertain_credential_identity": 35
+    },
+    {
+      "organization": "Fortinet",
+      "host": "www.fortinet.com",
+      "candidate_records": 325,
+      "reviewable": 50,
+      "high_confidence": 2,
+      "likely_credential_identity": 23,
+      "learning_content_signals": 276,
+      "uncertain_credential_identity": 26
     },
     {
       "organization": "Altium",
@@ -245,21 +245,21 @@
     {
       "organization": "ISACA",
       "host": "www.isaca.org",
-      "candidate_records": 82,
+      "candidate_records": 81,
       "reviewable": 42,
       "high_confidence": 2,
       "likely_credential_identity": 29,
-      "learning_content_signals": 49,
+      "learning_content_signals": 48,
       "uncertain_credential_identity": 4
     },
     {
       "organization": "NVIDIA",
       "host": "www.nvidia.com",
-      "candidate_records": 258,
+      "candidate_records": 261,
       "reviewable": 42,
       "high_confidence": 0,
       "likely_credential_identity": 58,
-      "learning_content_signals": 196,
+      "learning_content_signals": 199,
       "uncertain_credential_identity": 4
     },
     {
@@ -296,10 +296,10 @@
       "organization": "Class Central",
       "host": "www.classcentral.com",
       "candidate_records": 114,
-      "reviewable": 33,
+      "reviewable": 35,
       "high_confidence": 13,
-      "likely_credential_identity": 5,
-      "learning_content_signals": 84,
+      "likely_credential_identity": 7,
+      "learning_content_signals": 82,
       "uncertain_credential_identity": 25
     },
     {
@@ -345,22 +345,22 @@
     {
       "organization": "FutureLearn",
       "host": "www.futurelearn.com",
-      "candidate_records": 165,
+      "candidate_records": 171,
       "reviewable": 30,
       "high_confidence": 3,
       "likely_credential_identity": 9,
-      "learning_content_signals": 146,
+      "learning_content_signals": 152,
       "uncertain_credential_identity": 10
     },
     {
-      "organization": "OpenAI Academy",
-      "host": "academy.openai.com",
-      "candidate_records": 37,
-      "reviewable": 27,
+      "organization": "Kubernetes",
+      "host": "kubernetes.io",
+      "candidate_records": 64,
+      "reviewable": 28,
       "high_confidence": 0,
-      "likely_credential_identity": 0,
-      "learning_content_signals": 9,
-      "uncertain_credential_identity": 28
+      "likely_credential_identity": 28,
+      "learning_content_signals": 36,
+      "uncertain_credential_identity": 0
     },
     {
       "organization": "ISC2",
@@ -393,14 +393,14 @@
       "uncertain_credential_identity": 16
     },
     {
-      "organization": "Kubernetes",
-      "host": "kubernetes.io",
-      "candidate_records": 61,
-      "reviewable": 25,
+      "organization": "OpenAI Academy",
+      "host": "academy.openai.com",
+      "candidate_records": 34,
+      "reviewable": 26,
       "high_confidence": 0,
-      "likely_credential_identity": 25,
-      "learning_content_signals": 36,
-      "uncertain_credential_identity": 0
+      "likely_credential_identity": 0,
+      "learning_content_signals": 8,
+      "uncertain_credential_identity": 26
     },
     {
       "organization": "Raspberry Pi Foundation",
@@ -421,6 +421,26 @@
       "likely_credential_identity": 9,
       "learning_content_signals": 98,
       "uncertain_credential_identity": 19
+    },
+    {
+      "organization": "JFrog",
+      "host": "academy.jfrog.com",
+      "candidate_records": 39,
+      "reviewable": 20,
+      "high_confidence": 0,
+      "likely_credential_identity": 7,
+      "learning_content_signals": 21,
+      "uncertain_credential_identity": 11
+    },
+    {
+      "organization": "JFrog Academy",
+      "host": "academy.jfrog.com",
+      "candidate_records": 39,
+      "reviewable": 20,
+      "high_confidence": 0,
+      "likely_credential_identity": 7,
+      "learning_content_signals": 21,
+      "uncertain_credential_identity": 11
     },
     {
       "organization": "FAO eLearning Academy",
@@ -475,32 +495,12 @@
     {
       "organization": "WHO Academy",
       "host": "www.who.int",
-      "candidate_records": 23,
-      "reviewable": 15,
+      "candidate_records": 21,
+      "reviewable": 14,
       "high_confidence": 0,
       "likely_credential_identity": 0,
-      "learning_content_signals": 14,
+      "learning_content_signals": 12,
       "uncertain_credential_identity": 9
-    },
-    {
-      "organization": "JFrog",
-      "host": "academy.jfrog.com",
-      "candidate_records": 30,
-      "reviewable": 13,
-      "high_confidence": 0,
-      "likely_credential_identity": 3,
-      "learning_content_signals": 16,
-      "uncertain_credential_identity": 11
-    },
-    {
-      "organization": "JFrog Academy",
-      "host": "academy.jfrog.com",
-      "candidate_records": 30,
-      "reviewable": 13,
-      "high_confidence": 0,
-      "likely_credential_identity": 3,
-      "learning_content_signals": 16,
-      "uncertain_credential_identity": 11
     },
     {
       "organization": "BSI",
@@ -535,21 +535,21 @@
     {
       "organization": "SANS Institute",
       "host": "www.sans.org",
-      "candidate_records": 38,
+      "candidate_records": 46,
       "reviewable": 11,
       "high_confidence": 1,
       "likely_credential_identity": 0,
-      "learning_content_signals": 35,
+      "learning_content_signals": 43,
       "uncertain_credential_identity": 3
     },
     {
       "organization": "Esri",
       "host": "www.esri.com",
-      "candidate_records": 96,
+      "candidate_records": 103,
       "reviewable": 11,
       "high_confidence": 0,
       "likely_credential_identity": 15,
-      "learning_content_signals": 80,
+      "learning_content_signals": 87,
       "uncertain_credential_identity": 1
     },
     {
@@ -743,13 +743,23 @@
       "uncertain_credential_identity": 0
     },
     {
+      "organization": "Нетология",
+      "host": "netology.ru",
+      "candidate_records": 3,
+      "reviewable": 3,
+      "high_confidence": 0,
+      "likely_credential_identity": 0,
+      "learning_content_signals": 0,
+      "uncertain_credential_identity": 3
+    },
+    {
       "organization": "Unity",
       "host": "learn.unity.com",
-      "candidate_records": 51,
+      "candidate_records": 59,
       "reviewable": 2,
       "high_confidence": 2,
       "likely_credential_identity": 0,
-      "learning_content_signals": 49,
+      "learning_content_signals": 57,
       "uncertain_credential_identity": 2
     },
     {
@@ -800,6 +810,16 @@
       "high_confidence": 0,
       "likely_credential_identity": 32,
       "learning_content_signals": 0,
+      "uncertain_credential_identity": 0
+    },
+    {
+      "organization": "OpenSSF",
+      "host": "openssf.org",
+      "candidate_records": 14,
+      "reviewable": 2,
+      "high_confidence": 0,
+      "likely_credential_identity": 1,
+      "learning_content_signals": 13,
       "uncertain_credential_identity": 0
     },
     {
@@ -863,13 +883,13 @@
       "uncertain_credential_identity": 1
     },
     {
-      "organization": "OpenSSF",
-      "host": "openssf.org",
-      "candidate_records": 13,
+      "organization": "EIT Digital",
+      "host": "28digital.eu",
+      "candidate_records": 1,
       "reviewable": 1,
       "high_confidence": 0,
       "likely_credential_identity": 0,
-      "learning_content_signals": 13,
+      "learning_content_signals": 1,
       "uncertain_credential_identity": 0
     },
     {
@@ -905,11 +925,11 @@
     {
       "organization": "Открытое образование",
       "host": "openedu.ru",
-      "candidate_records": 185,
+      "candidate_records": 240,
       "reviewable": 0,
       "high_confidence": 0,
       "likely_credential_identity": 0,
-      "learning_content_signals": 185,
+      "learning_content_signals": 240,
       "uncertain_credential_identity": 0
     },
     {
@@ -973,28 +993,18 @@
       "uncertain_credential_identity": 0
     },
     {
+      "organization": "Grafana Labs",
+      "host": "grafana.com",
+      "candidate_records": 1,
+      "reviewable": 0,
+      "high_confidence": 0,
+      "likely_credential_identity": 0,
+      "learning_content_signals": 1,
+      "uncertain_credential_identity": 0
+    },
+    {
       "organization": "OWASP",
       "host": "owasp.org",
-      "candidate_records": 1,
-      "reviewable": 0,
-      "high_confidence": 0,
-      "likely_credential_identity": 0,
-      "learning_content_signals": 1,
-      "uncertain_credential_identity": 0
-    },
-    {
-      "organization": "OWASP Foundation",
-      "host": "owasp.org",
-      "candidate_records": 1,
-      "reviewable": 0,
-      "high_confidence": 0,
-      "likely_credential_identity": 0,
-      "learning_content_signals": 1,
-      "uncertain_credential_identity": 0
-    },
-    {
-      "organization": "Prometheus",
-      "host": "prometheus.io",
       "candidate_records": 1,
       "reviewable": 0,
       "high_confidence": 0,
@@ -6365,25 +6375,6 @@
       "tier": "high-confidence review candidate",
       "triage": "likely credential identity",
       "organization": "PECB",
-      "name": "Certification",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://pecb.com/en/skills",
-      "source": "https://pecb.com/en/skills",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "PECB",
       "name": "Get Certified",
       "evidence": "official-page-extraction",
       "method": "heading",
@@ -8890,25 +8881,6 @@
       "score": 8,
       "tier": "high-confidence review candidate",
       "triage": "learning-content signal",
-      "organization": "edX",
-      "name": "Professional Cloud Architect Renewal Exam Google Cloud Professional Certificate 4 courses",
-      "evidence": "official-page-extraction",
-      "method": "anchor",
-      "url": "https://www.edx.org/certificates/professional-certificate/googlecloud-professional-cloud-architect-renewal-exam",
-      "source": "https://www.edx.org/learn/artificial-intelligence",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title",
-        "learning-content language in title"
-      ]
-    },
-    {
-      "score": 8,
-      "tier": "high-confidence review candidate",
-      "triage": "learning-content signal",
       "organization": "Jira Service Management",
       "name": "Earn the Atlassian Cloud Fundamentals certificate",
       "evidence": "official-page-extraction",
@@ -9090,7 +9062,7 @@
       "tier": "high-confidence review candidate",
       "triage": "learning-content signal",
       "organization": "PECB",
-      "name": "Skills Course Certificate",
+      "name": "Complete the course and pass the exam",
       "evidence": "official-page-extraction",
       "method": "heading",
       "url": "https://pecb.com/en/skills",
@@ -9548,6 +9520,24 @@
       "method": "anchor",
       "url": "https://www.coursera.org/professional-certificates/aapc-medical-biller",
       "source": "https://www.coursera.org/courses?query=free",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
+      "organization": "Coursera",
+      "name": "Certified Associate in Project Management (CAPM)Â® Exam",
+      "evidence": "official-page-extraction",
+      "method": "anchor",
+      "url": "https://www.coursera.org/specializations/pearson-certified-associate-in-project-management-capm-exam",
+      "source": "https://www.coursera.org/courses?query=project%20management",
       "reasons": [
         "evidence=official-page-extraction",
         "official URL present",
@@ -10444,6 +10434,24 @@
       "triage": "uncertain credential identity",
       "organization": "Class Central",
       "name": "Education & Teaching topics",
+      "evidence": "official-page-extraction",
+      "method": "heading",
+      "url": "https://www.classcentral.com/subject/education",
+      "source": "https://www.classcentral.com/subject/education",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "method=heading",
+        "official URL present",
+        "source page present",
+        "specific credential name"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "uncertain credential identity",
+      "organization": "Class Central",
+      "name": "Master of Education in Advanced Teaching (M.Ed.) Online Degree",
       "evidence": "official-page-extraction",
       "method": "heading",
       "url": "https://www.classcentral.com/subject/education",
