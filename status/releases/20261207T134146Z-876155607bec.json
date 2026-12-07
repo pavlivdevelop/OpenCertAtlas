@@ -1,0 +1,80 @@
+{
+  "manifest_version": "1.2",
+  "project": "OpenCertAtlas",
+  "generated_at_utc": "2026-12-07T13:41:46.915823+00:00",
+  "build_trigger_sha": "876155607bec0b286c17f784947a731f0d53bea0",
+  "schema": {
+    "catalog": "status/CATALOG-SCHEMA.json",
+    "data_contract": "docs/DATA-CONTRACT.md",
+    "pathways": "taxonomy/pathways.json",
+    "pathway_mapping": "scripts/build_pathway_mapping_candidates.py"
+  },
+  "extractor": {
+    "path": "scripts/extract_official_credentials.py",
+    "sha256": "c572c1546889a8146211027667945b521b3e3e4f02c9a487194995d52d13544a"
+  },
+  "builder": {
+    "path": "scripts/build_official_catalog.py",
+    "sha256": "f898944674cb40817363d0be128445e87e5c83349ea7230be4adc71f020dd7ff"
+  },
+  "pathway_mapping": {
+    "path": "scripts/build_pathway_mapping_candidates.py",
+    "sha256": "a759c4996f9db553d453d239b3941c987714c7a2e097baf8f762d2ce8bdca782",
+    "status": "candidate-only",
+    "does_not_claim_credential_teaches_node": true,
+    "does_not_change_verification_or_free_status": true,
+    "csv_rows_including_header": 3069
+  },
+  "catalog": {
+    "records": 9160,
+    "free_signals": 81,
+    "verified_free_core": 0,
+    "conditional": 0,
+    "candidates": 9079
+  },
+  "queue": {
+    "review_queue_rows_including_header": 9161
+  },
+  "artifacts": {
+    "data/catalog-expanded.json": {
+      "bytes": 10110270,
+      "sha256": "c879e1134e7cada92195093beb38f01c4bc35f05d266cecabf57cdc54559a517"
+    },
+    "data/catalog-lite.json": {
+      "bytes": 4228972,
+      "sha256": "180b0e278dbc59c7f1c8db94bd0cb51e5298ab2e88a5c08dcf74150550b4fb5b"
+    },
+    "data/free-core.csv": {
+      "bytes": 314,
+      "sha256": "6de92bde8395a65de8eaf5f86d808b1ef9e395abb54ca63b7d2f499815714bbc"
+    },
+    "data/conditional.csv": {
+      "bytes": 314,
+      "sha256": "6de92bde8395a65de8eaf5f86d808b1ef9e395abb54ca63b7d2f499815714bbc"
+    },
+    "taxonomy/pathways.json": {
+      "bytes": 7046,
+      "sha256": "ddd9f54183b2179856968036ed4c679d33452334c414d9e7d5436ad9ee53c0b9"
+    },
+    "data/pathway-candidates-lite.json": {
+      "bytes": 702784,
+      "sha256": "518691a171d375c9d7330cb3aedcc87d9a727c77a4f86a4e521843d5bf38cdda"
+    },
+    "status/REVIEW-QUEUE.csv": {
+      "bytes": 3026255,
+      "sha256": "4a6643ce2739cb127e15325260e01f747987031175d8d2a1a146e27dddaa90d1"
+    },
+    "status/CREDENTIAL-PATHWAY-CANDIDATES.csv": {
+      "bytes": 717152,
+      "sha256": "e0d0cd473e3841fed145cf2003f249e764c57482b559388187c7f68b2ec59c94"
+    }
+  },
+  "reproducibility": {
+    "source_first": true,
+    "generated_outputs_are_not_seed_inputs": true,
+    "discovery_is_not_verification": true,
+    "free_status_requires_verified_free_evidence": true,
+    "build_trigger_sha_is_not_the_publication_commit_sha": true,
+    "pathway_mappings_are_non_authoritative_candidates": true
+  }
+}

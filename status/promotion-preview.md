@@ -1,13 +1,13 @@
 # Promotion preview
 
-- candidate records reviewed: 9017
-- deterministic review candidates (score ≥ 6): 2884
-- high-confidence review candidates (score ≥ 8): 584
-- likely credential identities: 1490
-- learning-content signals: 6188
-- issuer/provider groups: 102 (top 100 shown)
+- candidate records reviewed: 9079
+- deterministic review candidates (score ≥ 6): 2901
+- high-confidence review candidates (score ≥ 8): 591
+- likely credential identities: 1510
+- learning-content signals: 6228
+- issuer/provider groups: 101 (top 100 shown)
 - rows shown: 500
-- catalog SHA-256: `e9eb63107fe381982317ac4980850f48b2b772777d157d88cbf5437b5ed06fa4`
+- catalog SHA-256: `b392a35f4871d25796694f9a7d36bf64c93b9878ae6136dcadf963abc5db0618`
 
 This report is advisory only. It never changes catalog records, Evidence Status, or free status.
 Credential-language and learning-content heuristics affect triage only; they are not proof of credential identity.
@@ -21,8 +21,8 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 |---|---|---:|---:|---:|---:|---:|---:|
 | Vercel | vercel.com | 371 | 281 | 26 | 0 | 115 | 256 |
 | Cloud Security Alliance | cloudsecurityalliance.org | 236 | 172 | 53 | 46 | 96 | 94 |
+| PortSwigger | portswigger.net | 139 | 133 | 74 | 113 | 8 | 18 |
 | Hack The Box | academy.hackthebox.com | 364 | 122 | 23 | 33 | 240 | 91 |
-| PortSwigger | portswigger.net | 124 | 118 | 67 | 103 | 8 | 13 |
 | Atlassian | community.atlassian.com | 194 | 101 | 70 | 85 | 105 | 4 |
 | Jira Service Management | community.atlassian.com | 194 | 101 | 70 | 85 | 105 | 4 |
 | Oracle | www.oracle.com | 120 | 91 | 19 | 33 | 30 | 57 |
@@ -32,55 +32,53 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | PECB | pecb.com | 105 | 76 | 3 | 11 | 32 | 62 |
 | edX | www.edx.org | 121 | 73 | 3 | 16 | 97 | 8 |
 | Scrum Alliance | www.scrumalliance.org | 90 | 67 | 0 | 21 | 36 | 33 |
-| Coursera | www.coursera.org | 102 | 66 | 19 | 52 | 46 | 4 |
+| Coursera | www.coursera.org | 101 | 66 | 19 | 54 | 43 | 4 |
 | EIT Health | eithealth.eu | 69 | 62 | 22 | 25 | 15 | 29 |
-| RЭД СОФТ | education.red-soft.ru | 123 | 56 | 0 | 0 | 67 | 56 |
+| RЭД СОФТ | education.red-soft.ru | 124 | 56 | 0 | 0 | 67 | 57 |
 | Splunk | www.splunk.com | 279 | 55 | 0 | 64 | 199 | 16 |
 | PTC | www.ptc.com | 51 | 51 | 9 | 3 | 0 | 48 |
-| ITU Academy | academy.itu.int | 124 | 51 | 0 | 0 | 73 | 51 |
+| ITU Academy | academy.itu.int | 125 | 51 | 0 | 0 | 74 | 51 |
 | Palo Alto Networks | www.paloaltonetworks.com | 59 | 50 | 5 | 7 | 17 | 35 |
 | Fortinet | www.fortinet.com | 325 | 50 | 2 | 23 | 276 | 26 |
+| NVIDIA | www.nvidia.com | 269 | 46 | 0 | 62 | 203 | 4 |
 | Altium | www.altium.com | 91 | 44 | 4 | 2 | 49 | 40 |
 | Python Institute | pythoninstitute.org | 44 | 43 | 14 | 43 | 1 | 0 |
-| ISACA | www.isaca.org | 81 | 42 | 2 | 29 | 48 | 4 |
-| NVIDIA | www.nvidia.com | 261 | 42 | 0 | 58 | 199 | 4 |
+| ISACA | www.isaca.org | 82 | 43 | 2 | 30 | 48 | 4 |
 | ETSI | www.etsi.org | 57 | 41 | 0 | 2 | 16 | 39 |
+| Juniper Networks | networking-training.hpe.com | 44 | 40 | 6 | 9 | 4 | 31 |
+| FutureLearn | www.futurelearn.com | 180 | 40 | 5 | 17 | 152 | 11 |
 | Dassault Systèmes | www.3ds.com | 42 | 39 | 14 | 2 | 3 | 37 |
-| Juniper Networks | networking-training.hpe.com | 43 | 39 | 6 | 8 | 4 | 31 |
-| Class Central | www.classcentral.com | 114 | 35 | 13 | 7 | 82 | 25 |
-| PagerDuty | www.pagerduty.com | 48 | 32 | 14 | 8 | 20 | 20 |
-| Red Hat | www.redhat.com | 230 | 31 | 0 | 42 | 179 | 9 |
-| Snowflake | learn.snowflake.com | 216 | 30 | 14 | 19 | 196 | 1 |
+| Class Central | www.classcentral.com | 113 | 34 | 13 | 5 | 82 | 26 |
+| Red Hat | www.redhat.com | 233 | 31 | 0 | 42 | 182 | 9 |
+| PagerDuty | www.pagerduty.com | 42 | 30 | 14 | 7 | 16 | 19 |
 | USGS | www.usgs.gov | 30 | 30 | 4 | 0 | 0 | 30 |
-| FutureLearn | www.futurelearn.com | 171 | 30 | 3 | 9 | 152 | 10 |
-| Kubernetes | kubernetes.io | 64 | 28 | 0 | 28 | 36 | 0 |
+| Snowflake | learn.snowflake.com | 216 | 29 | 13 | 18 | 197 | 1 |
+| Kubernetes | kubernetes.io | 62 | 28 | 0 | 28 | 34 | 0 |
 | ISC2 | www.isc2.org | 26 | 26 | 15 | 25 | 0 | 1 |
 | JetBrains Academy | www.jetbrains.com | 32 | 26 | 5 | 0 | 14 | 18 |
 | NI | www.ni.com | 39 | 26 | 2 | 4 | 19 | 16 |
-| OpenAI Academy | academy.openai.com | 34 | 26 | 0 | 0 | 8 | 26 |
+| OpenAI Academy | academy.openai.com | 39 | 26 | 0 | 0 | 10 | 29 |
 | Raspberry Pi Foundation | training-hub.raspberrypi.org | 104 | 22 | 0 | 23 | 81 | 0 |
 | MIT OpenCourseWare | ocw.mit.edu | 126 | 21 | 1 | 9 | 98 | 19 |
-| JFrog | academy.jfrog.com | 39 | 20 | 0 | 7 | 21 | 11 |
-| JFrog Academy | academy.jfrog.com | 39 | 20 | 0 | 7 | 21 | 11 |
 | FAO eLearning Academy | elearning.fao.org | 80 | 19 | 4 | 8 | 70 | 2 |
-| Hugging Face | huggingface.co | 278 | 17 | 0 | 13 | 263 | 2 |
+| Hugging Face | huggingface.co | 304 | 19 | 0 | 15 | 287 | 2 |
+| JFrog | academy.jfrog.com | 39 | 18 | 0 | 5 | 23 | 11 |
+| JFrog Academy | academy.jfrog.com | 39 | 18 | 0 | 5 | 23 | 11 |
 | Linux Professional Institute | www.lpi.org | 18 | 16 | 4 | 13 | 2 | 3 |
 | Tableau | www.tableau.com | 51 | 16 | 1 | 13 | 36 | 2 |
 | Databricks | www.databricks.com | 78 | 15 | 2 | 19 | 59 | 0 |
-| WHO Academy | www.who.int | 21 | 14 | 0 | 0 | 12 | 9 |
+| WHO Academy | www.who.int | 20 | 13 | 0 | 0 | 12 | 8 |
 | BSI | www.bsigroup.com | 25 | 12 | 1 | 8 | 13 | 4 |
 | UN CC:Learn | unccelearn.org | 255 | 12 | 0 | 12 | 242 | 1 |
 | ISC2 Learning | www.isc2.org | 94 | 12 | 0 | 15 | 78 | 1 |
 | SANS Institute | www.sans.org | 46 | 11 | 1 | 0 | 43 | 3 |
-| Esri | www.esri.com | 103 | 11 | 0 | 15 | 87 | 1 |
+| Esri | www.esri.com | 104 | 11 | 0 | 15 | 88 | 1 |
 | EIT Manufacturing | www.eit.europa.eu | 9 | 9 | 3 | 0 | 0 | 9 |
 | EIT Climate-KIC | www.climate-kic.org | 11 | 8 | 0 | 0 | 4 | 7 |
 | Rohde & Schwarz | www.rohde-schwarz.com | 8 | 7 | 0 | 0 | 1 | 7 |
 | QGIS | www.qgis.org | 6 | 6 | 4 | 5 | 1 | 0 |
 | OpenEDX | openedx.org | 6 | 6 | 2 | 0 | 0 | 6 |
 | Confluent | developer.confluent.io | 66 | 6 | 1 | 1 | 65 | 0 |
-| Siemens | www.siemens.com | 6 | 6 | 0 | 0 | 0 | 6 |
-| Ansible | www.redhat.com | 19 | 5 | 4 | 3 | 14 | 2 |
 | Power BI / Microsoft | learn.microsoft.com | 65 | 5 | 3 | 5 | 60 | 0 |
 | NIST | www.nist.gov | 5 | 5 | 1 | 0 | 0 | 5 |
 | KNIME | www.knime.com | 5 | 4 | 1 | 2 | 3 | 0 |
@@ -88,15 +86,17 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | Elastic | www.elastic.co | 88 | 4 | 0 | 9 | 79 | 0 |
 | CompTIA | www.comptia.org | 4 | 4 | 0 | 2 | 0 | 2 |
 | TryHackMe | tryhackme.com | 4 | 4 | 0 | 0 | 1 | 3 |
-| DigitalOcean | www.digitalocean.com | 5 | 3 | 2 | 2 | 3 | 0 |
+| Ansible | www.redhat.com | 17 | 3 | 2 | 3 | 13 | 1 |
+| DigitalOcean | www.digitalocean.com | 6 | 3 | 2 | 2 | 4 | 0 |
 | HashiCorp | developer.hashicorp.com | 3 | 3 | 2 | 3 | 0 | 0 |
 | Neo4j | graphacademy.neo4j.com | 22 | 3 | 1 | 3 | 19 | 0 |
 | Microsoft | learn.microsoft.com | 13 | 3 | 1 | 3 | 10 | 0 |
 | Нетология | netology.ru | 3 | 3 | 0 | 0 | 0 | 3 |
 | Unity | learn.unity.com | 59 | 2 | 2 | 0 | 57 | 2 |
 | Chainlink | docs.chain.link | 2 | 2 | 1 | 2 | 0 | 0 |
-| Linux Foundation | training.linuxfoundation.org | 298 | 2 | 0 | 13 | 285 | 0 |
-| Linux Foundation Training | training.linuxfoundation.org | 298 | 2 | 0 | 13 | 285 | 0 |
+| EIT Digital | 28digital.eu | 2 | 2 | 1 | 0 | 1 | 1 |
+| Linux Foundation | training.linuxfoundation.org | 304 | 2 | 0 | 13 | 291 | 0 |
+| Linux Foundation Training | training.linuxfoundation.org | 304 | 2 | 0 | 13 | 291 | 0 |
 | Looker / Google | docs.cloud.google.com | 141 | 2 | 0 | 2 | 139 | 0 |
 | Salesforce Trailhead | trailhead.salesforce.com | 32 | 2 | 0 | 32 | 0 | 0 |
 | OpenSSF | openssf.org | 14 | 2 | 0 | 1 | 13 | 0 |
@@ -106,11 +106,10 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | PyTorch | pytorch.org | 2 | 2 | 0 | 1 | 1 | 0 |
 | Web3 Foundation | web3.foundation | 2 | 2 | 0 | 0 | 0 | 2 |
 | COMSOL | www.comsol.com | 320 | 1 | 0 | 0 | 319 | 1 |
-| EIT Digital | 28digital.eu | 1 | 1 | 0 | 0 | 1 | 0 |
+| Synopsys | www.synopsys.com | 2 | 1 | 0 | 0 | 2 | 0 |
 | Google Cloud | www.skills.google | 1 | 1 | 0 | 1 | 0 | 0 |
 | Lattice Semiconductor | www.latticesemi.com | 1 | 1 | 0 | 0 | 1 | 0 |
-| NASA | www.nasa.gov | 1 | 1 | 0 | 0 | 0 | 1 |
-| Открытое образование | openedu.ru | 240 | 0 | 0 | 0 | 240 | 0 |
+| Открытое образование | openedu.ru | 235 | 0 | 0 | 0 | 235 | 0 |
 | 1C | 1c.ru | 66 | 0 | 0 | 0 | 66 | 0 |
 | fast.ai | course.fast.ai | 56 | 0 | 0 | 0 | 56 | 0 |
 | Eclipse Foundation | www.eclipse.org | 39 | 0 | 0 | 0 | 39 | 0 |
@@ -119,6 +118,7 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | Dassault Aviation | www.dassault-aviation.com | 1 | 0 | 0 | 0 | 1 | 0 |
 | Grafana Labs | grafana.com | 1 | 0 | 0 | 0 | 1 | 0 |
 | OWASP | owasp.org | 1 | 0 | 0 | 0 | 1 | 0 |
+| OWASP Foundation | owasp.org | 1 | 0 | 0 | 0 | 1 | 0 |
 
 ## Candidate records
 
@@ -134,9 +134,9 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | 10 | high-confidence review candidate | likely credential identity | Cloud Security Alliance | Certify your Skills with a CSA Digital Badge | official-page-extraction | heading | https://cloudsecurityalliance.org/education/digital-badges/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 10 | high-confidence review candidate | likely credential identity | Cloud Security Alliance | Gain the skills and credentials to audit cloud and AI systems against CSA STAR certification frameworks. | official-page-extraction | heading | https://cloudsecurityalliance.org/education/star-auditor-training/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 10 | high-confidence review candidate | likely credential identity | Cloud Security Alliance | Gain the skills and credentials to audit cloud and AI systems against CSA STAR certification frameworks. | official-page-extraction | heading | https://cloudsecurityalliance.org/education/star-auditor-training | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
-| 10 | high-confidence review candidate | likely credential identity | FutureLearn | AWS AI Practitioner - Foundational, Professional Certificate | official-page-extraction | heading | https://www.futurelearn.com/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
+| 10 | high-confidence review candidate | likely credential identity | FutureLearn | AWS AI Business Strategist, Professional Certificate | official-page-extraction | heading | https://www.futurelearn.com/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 10 | high-confidence review candidate | likely credential identity | HashiCorp | New! Terraform Professional certification exam | official-page-extraction | heading | https://developer.hashicorp.com/certifications | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
-| 10 | high-confidence review candidate | likely credential identity | Juniper Networks | Certification Program Overview | official-page-extraction | jsonld | https://networking-training.hpe.com/content/user_activity_info.aspx?id=14346 | evidence=official-page-extraction; method=jsonld; official URL present; source page present; specific credential name; credential language in title |
+| 10 | high-confidence review candidate | likely credential identity | Juniper Networks | HPE Networking Certification Program | official-page-extraction | jsonld | https://networking-training.hpe.com/content/user_activity_info.aspx?id=14346 | evidence=official-page-extraction; method=jsonld; official URL present; source page present; specific credential name; credential language in title |
 | 10 | high-confidence review candidate | likely credential identity | PortSwigger | Do I need a user account to get a certification exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 10 | high-confidence review candidate | likely credential identity | PortSwigger | How do I prepare for the certification exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 10 | high-confidence review candidate | likely credential identity | PortSwigger | Make sure you're fully prepared to undertake the Burp Suite Certified Practitioner exam | official-page-extraction | heading | https://portswigger.net/web-security/certification/how-to-prepare | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
@@ -277,7 +277,7 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | 9 | high-confidence review candidate | likely credential identity | EIT Health | Value-Based Healthcare – Certified Innovation Path | official-page-extraction | heading | https://eithealth.eu/what-we-do/education/student/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | EIT Health | Value-Based Healthcare – Certified Innovation Path | official-page-extraction | heading | https://eithealth.eu/what-we-do/our-programmes/education/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | FAO eLearning Academy | Certification with digital badges Page | official-page-extraction | anchor | https://elearning.fao.org/mod/page/view.php?id=5179 | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
-| 9 | high-confidence review candidate | likely credential identity | FutureLearn | Graduate Certificate in Cybersecurity | official-page-extraction | heading | https://www.futurelearn.com/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
+| 9 | high-confidence review candidate | likely credential identity | FutureLearn | Digital Badges and Credentials: Making Skills Visible | official-page-extraction | jsonld | https://www.futurelearn.com/courses/digital-badges-and-credentials-making-skills-visible | evidence=official-page-extraction; method=jsonld; official URL present; source page present; specific credential name; credential language in title; learning-content URL pattern |
 | 9 | high-confidence review candidate | likely credential identity | Hack The Box | Credential Access Tradecraft Analysis | official-page-extraction | heading | https://academy.hackthebox.com/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | Hack The Box | Get Certified | official-page-extraction | heading | https://academy.hackthebox.com/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | Hack The Box | Get certified with HTB | official-page-extraction | heading | https://academy.hackthebox.com/ | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
@@ -418,6 +418,8 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Buying your exam | official-page-extraction | heading | https://portswigger.net/web-security/certification | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Can I contact you for hints and tips on how to complete the practice exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Can I use a Burp Suite Professional license that is registered to my employee email address to take the exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
+| 9 | high-confidence review candidate | likely credential identity | PortSwigger | Can I use a Burp Suite Professional trial to take the exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
+| 9 | high-confidence review candidate | likely credential identity | PortSwigger | Can I use AI tools during the exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Can I use BApp extensions to help me complete the exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Can I use third party tools to take the exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Do I need a Burp Suite Professional license to take the exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
@@ -441,9 +443,11 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | How the exam works | official-page-extraction | heading | https://portswigger.net/web-security/certification/exam-hints-and-guidance | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | How the exam works | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | How to prepare for your certification | official-page-extraction | heading | https://portswigger.net/web-security/certification/how-to-prepare | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
+| 9 | high-confidence review candidate | likely credential identity | PortSwigger | I think an exam application was broken. Can you check it? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Is the exam open book? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Is there a retake button within the exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Preparing for the exam | official-page-extraction | heading | https://portswigger.net/web-security/certification/how-it-works | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
+| 9 | high-confidence review candidate | likely credential identity | PortSwigger | Preparing for your exam | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Preparing to take the exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Purchasing your exam | official-page-extraction | heading | https://portswigger.net/web-security/certification/how-it-works | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Ready to take a practice exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/practice-exam | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
@@ -451,18 +455,21 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Take the practice exam | official-page-extraction | heading | https://portswigger.net/web-security/certification/exam-hints-and-guidance | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Take the practice exam | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Taken the exam and didn't pass? | official-page-extraction | heading | https://portswigger.net/web-security/certification/exam-hints-and-guidance | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
+| 9 | high-confidence review candidate | likely credential identity | PortSwigger | Taking the exam | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Useful resources for your practice exam | official-page-extraction | heading | https://portswigger.net/web-security/certification/practice-exam | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Validate your certification | official-page-extraction | heading | https://portswigger.net/web-security/certification | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Verifying your exam results | official-page-extraction | heading | https://portswigger.net/web-security/certification/how-it-works | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | What currencies do you accept when making payment for the exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | What happens if I make a mistake during the exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | What is a Burp Suite Certified Practitioner? | official-page-extraction | heading | https://portswigger.net/web-security/certification | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
+| 9 | high-confidence review candidate | likely credential identity | PortSwigger | What should I do if I have a technical problem during the exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | What skill levels do I need to be able to take the exam? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | What the exam involves | official-page-extraction | heading | https://portswigger.net/web-security/certification/how-to-prepare | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | What the exam involves | official-page-extraction | heading | https://portswigger.net/web-security/certification/how-it-works | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | What the exam involves | official-page-extraction | heading | https://portswigger.net/web-security/certification/practice-exam | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | What the exam involves | official-page-extraction | heading | https://portswigger.net/web-security/certification/exam-hints-and-guidance | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | What the exam involves | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
+| 9 | high-confidence review candidate | likely credential identity | PortSwigger | Which name appears on my certificate? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Why become a Burp Suite Certified Practitioner? | official-page-extraction | heading | https://portswigger.net/web-security/certification | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Why do I need a Burp Suite Professional license to take the exam - couldn't I just use Burp Suite Community Edition instead? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
 | 9 | high-confidence review candidate | likely credential identity | PortSwigger | Why is automated proctoring a part of the exam process? | official-page-extraction | heading | https://portswigger.net/web-security/certification/frequently-asked-questions | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title |
@@ -516,7 +523,6 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | 9 | high-confidence review candidate | uncertain credential identity | Vercel | Vercel Sandbox | official-page-extraction | jsonld | https://vercel.com/academy/vercel-sandbox | evidence=official-page-extraction; method=jsonld; official URL present; source page present; specific credential name |
 | 8 | high-confidence review candidate | learning-content signal | Ansible | Discover training and certification options | official-page-extraction | heading | https://www.redhat.com/en/technologies/management/ansible/learn?sc_cid=7015Y000003szaeQAA | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
 | 8 | high-confidence review candidate | learning-content signal | Ansible | Training & certification | official-page-extraction | heading | https://www.redhat.com/en/technologies/management/ansible/learn?sc_cid=7015Y000003szaeQAA | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
-| 8 | high-confidence review candidate | learning-content signal | Ansible | Training and certification for Ansible Automation Platform | official-page-extraction | heading | https://www.redhat.com/en/technologies/management/ansible/learn?sc_cid=7015Y000003szaeQAA | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
 | 8 | high-confidence review candidate | learning-content signal | Atlassian | Earn the Atlassian Cloud Fundamentals certificate | official-page-extraction | heading | https://community.atlassian.com/learning/catalog | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
 | 8 | high-confidence review candidate | learning-content signal | Atlassian | Earn the Jira Service Management with AI Fundamentals certificate | official-page-extraction | heading | https://community.atlassian.com/learning/catalog?product=Rovo | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
 | 8 | high-confidence review candidate | learning-content signal | Atlassian | Earn the Jira Service Management with AI Fundamentals certificate | official-page-extraction | heading | https://community.atlassian.com/learning/catalog?product=Jira+Service+Management | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name; credential language in title; learning-content language in title |
@@ -591,6 +597,7 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | 8 | high-confidence review candidate | likely credential identity | edX | Professional Certificate Programs | official-page-extraction | anchor | https://www.edx.org/certificates/professional-certificate | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
 | 8 | high-confidence review candidate | likely credential identity | edX | Professional Certificates | official-page-extraction | anchor | https://www.edx.org/certificates/professional-certificate | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
 | 8 | high-confidence review candidate | likely credential identity | FAO eLearning Academy | Certification à l’aide de badges numériques Page | official-page-extraction | anchor | https://elearning.fao.org/mod/page/view.php?id=6539 | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
+| 8 | high-confidence review candidate | likely credential identity | FutureLearn | Forecasting in Business and Economics Master the tools and methods of time series forecasting to predict and analyse trends in business and economic contexts. microcredential | official-page-extraction | anchor | https://www.futurelearn.com/microcredentials/forecasting-in-business-and-economics | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
 | 8 | high-confidence review candidate | likely credential identity | Hack The Box | HTB Certified Active Directory Pentesting Expert 15 Modules Exam Included Related Job Role Path Active Directory Penetration Tester Get certified for $1260 | official-page-extraction | anchor | https://academy.hackthebox.com/preview/certifications/htb-certified-active-directory-pentesting-expert | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
 | 8 | high-confidence review candidate | likely credential identity | Hack The Box | HTB Certified Defensive Security Analyst 15 Modules Exam Included Related Job Role Path SOC Analyst Get certified for $490 | official-page-extraction | anchor | https://academy.hackthebox.com/preview/certifications/htb-certified-defensive-security-analyst | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
 | 8 | high-confidence review candidate | likely credential identity | Hack The Box | HTB Certified Detection Engineering Principal 13 Modules Exam Included Related Job Role Path Detection Engineer Get certified for $1260 | official-page-extraction | anchor | https://academy.hackthebox.com/preview/certifications/htb-certified-detection-engineering-principal | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
@@ -610,17 +617,10 @@ Manual review must confirm the issuer page, credential-bearing activity, current
 | 8 | high-confidence review candidate | likely credential identity | Power BI / Microsoft | Microsoft Certified: Data Analyst Associate certification | official-page-extraction | anchor | https://learn.microsoft.com/en-us/certifications/data-analyst-associate/?azure-portal=true | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
 | 8 | high-confidence review candidate | likely credential identity | Power BI / Microsoft | Microsoft Certified: Data Analyst Associate certification | official-page-extraction | anchor | https://learn.microsoft.com/en-us/certifications/data-analyst-associate/ | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
 | 8 | high-confidence review candidate | likely credential identity | Power BI / Microsoft | Take the certification practice assessment | official-page-extraction | anchor | https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/practice/assessment?assessment-type=practice&assessmentId=48&practice-assessment-type=certification | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
-| 8 | high-confidence review candidate | likely credential identity | Snowflake | Certification DAA-C01 SnowProÂ® Advanced: Data Analyst (Retiring December 1, 2026) The SnowProÂ® Advanced: Data Analyst Certification Exam wi... Learn More | official-page-extraction | anchor | https://learn.snowflake.com/en/certifications/snowpro-advanced-dataanalyst/ | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
 | 8 | high-confidence review candidate | likely credential identity | Snowflake | Certification GES-C02 SnowProÂ® Specialty: Gen AI The SnowProÂ® Specialty: Gen AI Certification Exam will va... Learn More | official-page-extraction | anchor | https://learn.snowflake.com/en/certifications/snowpro-GenAI-C02/ | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
-| 8 | high-confidence review candidate | likely credential identity | Snowflake | Certification NAS-C02 SnowProÂ® Specialty: Native Apps TheÂ SnowProÂ® Specialty: Native Apps Certification Exam wi... Learn More | official-page-extraction | anchor | https://learn.snowflake.com/en/certifications/snowpro-nativeapps-c02/ | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
+| 8 | high-confidence review candidate | likely credential identity | Snowflake | Certification NAS-C02 SnowProÂ® Specialty: Native Apps (Retiring January 31, 2027) TheÂ SnowProÂ® Specialty: Native Apps Certification Exam wi... Learn More | official-page-extraction | anchor | https://learn.snowflake.com/en/certifications/snowpro-nativeapps-c02/ | evidence=official-page-extraction; official URL present; source page present; specific credential name; credential language in title |
 | 8 | high-confidence review candidate | uncertain credential identity | Altium | Altium Education Programs | official-page-extraction | heading | https://www.altium.com/education | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |
 | 8 | high-confidence review candidate | uncertain credential identity | Altium | See What Altium Education Programs Can Do for You | official-page-extraction | heading | https://www.altium.com/education | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |
 | 8 | high-confidence review candidate | uncertain credential identity | Altium | Thank you for enrolling in Altium’s Free Student License and Education Curriculum. | official-page-extraction | heading | https://www.altium.com/education/students | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |
-| 8 | high-confidence review candidate | uncertain credential identity | Ansible | Continue your education and discover best practices | official-page-extraction | heading | https://www.redhat.com/en/technologies/management/ansible/learn?sc_cid=7015Y000003szaeQAA | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |
+| 8 | high-confidence review candidate | uncertain credential identity | Class Central | Adapting Higher Education Teaching for an Online Environment | official-page-extraction | heading | https://www.classcentral.com/subject/education | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |
 | 8 | high-confidence review candidate | uncertain credential identity | Class Central | AI for Education (Basic) | official-page-extraction | heading | https://www.classcentral.com/subject/education | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |
-| 8 | high-confidence review candidate | uncertain credential identity | Class Central | AI for Education (Intermediate) | official-page-extraction | heading | https://www.classcentral.com/subject/education | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |
-| 8 | high-confidence review candidate | uncertain credential identity | Class Central | AI in Education: Leveraging ChatGPT for Teaching | official-page-extraction | heading | https://www.classcentral.com/subject/education | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |
-| 8 | high-confidence review candidate | uncertain credential identity | Class Central | Artificial Intelligence (AI) Education for Teachers | official-page-extraction | heading | https://www.classcentral.com/subject/education | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |
-| 8 | high-confidence review candidate | uncertain credential identity | Class Central | Disability Inclusion in Education: Building Systems of Support | official-page-extraction | heading | https://www.classcentral.com/subject/education | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |
-| 8 | high-confidence review candidate | uncertain credential identity | Class Central | Education & Teaching topics | official-page-extraction | heading | https://www.classcentral.com/subject/education | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |
-| 8 | high-confidence review candidate | uncertain credential identity | Class Central | Master of Education in Advanced Teaching (M.Ed.) Online Degree | official-page-extraction | heading | https://www.classcentral.com/subject/education | evidence=official-page-extraction; method=heading; official URL present; source page present; specific credential name |
