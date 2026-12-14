@@ -1,8 +1,8 @@
 {
   "manifest_version": "1.2",
   "project": "OpenCertAtlas",
-  "generated_at_utc": "2026-12-07T13:41:46.915823+00:00",
-  "build_trigger_sha": "876155607bec0b286c17f784947a731f0d53bea0",
+  "generated_at_utc": "2026-12-14T19:31:02.592310+00:00",
+  "build_trigger_sha": "a755593056eb9cfd266c647a627bb8fc590f2d3e",
   "schema": {
     "catalog": "status/CATALOG-SCHEMA.json",
     "data_contract": "docs/DATA-CONTRACT.md",
@@ -23,26 +23,26 @@
     "status": "candidate-only",
     "does_not_claim_credential_teaches_node": true,
     "does_not_change_verification_or_free_status": true,
-    "csv_rows_including_header": 3069
+    "csv_rows_including_header": 3147
   },
   "catalog": {
-    "records": 9160,
+    "records": 9419,
     "free_signals": 81,
     "verified_free_core": 0,
     "conditional": 0,
-    "candidates": 9079
+    "candidates": 9338
   },
   "queue": {
-    "review_queue_rows_including_header": 9161
+    "review_queue_rows_including_header": 9420
   },
   "artifacts": {
     "data/catalog-expanded.json": {
-      "bytes": 10110270,
-      "sha256": "c879e1134e7cada92195093beb38f01c4bc35f05d266cecabf57cdc54559a517"
+      "bytes": 10410994,
+      "sha256": "856dd88c1d9c0f29846ab0fb84aa60ef90f120be1edab92da979c2dab7aa5ccc"
     },
     "data/catalog-lite.json": {
-      "bytes": 4228972,
-      "sha256": "180b0e278dbc59c7f1c8db94bd0cb51e5298ab2e88a5c08dcf74150550b4fb5b"
+      "bytes": 4362452,
+      "sha256": "0403e17b2e3f466eec769e871cb53a6c5c39fb2ab81b00d6a58ecc49ae354bd1"
     },
     "data/free-core.csv": {
       "bytes": 314,
@@ -57,16 +57,16 @@
       "sha256": "ddd9f54183b2179856968036ed4c679d33452334c414d9e7d5436ad9ee53c0b9"
     },
     "data/pathway-candidates-lite.json": {
-      "bytes": 702784,
-      "sha256": "518691a171d375c9d7330cb3aedcc87d9a727c77a4f86a4e521843d5bf38cdda"
+      "bytes": 720642,
+      "sha256": "57e92320cb109a423838618620f5db148b158937878f08c4e74ec93fbc684226"
     },
     "status/REVIEW-QUEUE.csv": {
-      "bytes": 3026255,
-      "sha256": "4a6643ce2739cb127e15325260e01f747987031175d8d2a1a146e27dddaa90d1"
+      "bytes": 3127548,
+      "sha256": "a8df0b4c0be407154d3e3f8e9b4cd0cfe9658369c2ed6607bb2f1b1ddcfb4419"
     },
     "status/CREDENTIAL-PATHWAY-CANDIDATES.csv": {
-      "bytes": 717152,
-      "sha256": "e0d0cd473e3841fed145cf2003f249e764c57482b559388187c7f68b2ec59c94"
+      "bytes": 745051,
+      "sha256": "a7a048b742d700bd0446a05449e475190e4dd711aa9d4b59d2c87ffb10024b7e"
     }
   },
   "reproducibility": {

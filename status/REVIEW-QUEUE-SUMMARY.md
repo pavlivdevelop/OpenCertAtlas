@@ -1,8 +1,8 @@
 # Review queue summary
 
-Generated: 2026-12-07T13:41:43.558190Z
+Generated: 2026-12-14T19:31:00.796734Z
 
-- Queue records: **9,160**
+- Queue records: **9,419**
 - Browser batch: **600**
 - Promotion: **manual only**; this artifact does not change Evidence Status.
 
@@ -12,7 +12,7 @@ Generated: 2026-12-07T13:41:43.558190Z
 | ---: | --- | ---: |
 | 10 | Candidate with free-price signal | 0 |
 | 15 | Credential free-price signal needs promotion review | 81 |
-| 20 | Candidate credential identity needs verification | 9,079 |
+| 20 | Candidate credential identity needs verification | 9,338 |
 | 30 | Credential needs issuer-level evidence review | 0 |
 
 ## Operating rule
