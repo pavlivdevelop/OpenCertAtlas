@@ -1,12 +1,12 @@
 # Source health
 
-Generated: 2026-12-17T10:34:33.074250Z
+Generated: 2026-12-18T10:03:32.563734Z
 
 - Provider seed URLs checked: **210**
 - Reachable: **154**
-- Reachable but restricted/rate-limited: **30**
-- HTTP errors: **17**
-- Unreachable: **9**
+- Reachable but restricted/rate-limited: **29**
+- HTTP errors: **16**
+- Unreachable: **11**
 
 ## Interpretation
 
