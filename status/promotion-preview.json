@@ -1,13 +1,13 @@
 {
   "schema_version": "1.3",
-  "catalog_sha256": "45ecdd3f89f88046e51fea4873c034b8b050d06e1da25d828a03901192609361",
-  "candidate_records": 9338,
-  "reviewable": 3092,
-  "high_confidence": 605,
-  "likely_credential_identity": 1586,
-  "learning_content_signals": 6374,
-  "provider_count": 102,
-  "providers_shown": 100,
+  "catalog_sha256": "e62f068260cc8c3f60b31ff36b32f9e0fd3b2f6a1315a0a6087b4e390dbb94be",
+  "candidate_records": 9119,
+  "reviewable": 2937,
+  "high_confidence": 580,
+  "likely_credential_identity": 1526,
+  "learning_content_signals": 6304,
+  "provider_count": 99,
+  "providers_shown": 99,
   "rows_shown": 500,
   "advisory_only": true,
   "auto_promotion": false,
@@ -25,12 +25,12 @@
     {
       "organization": "edX",
       "host": "www.edx.org",
-      "candidate_records": 408,
-      "reviewable": 233,
+      "candidate_records": 395,
+      "reviewable": 230,
       "high_confidence": 14,
       "likely_credential_identity": 84,
-      "learning_content_signals": 306,
-      "uncertain_credential_identity": 18
+      "learning_content_signals": 294,
+      "uncertain_credential_identity": 17
     },
     {
       "organization": "Cloud Security Alliance",
@@ -45,41 +45,41 @@
     {
       "organization": "PortSwigger",
       "host": "portswigger.net",
-      "candidate_records": 139,
-      "reviewable": 133,
+      "candidate_records": 147,
+      "reviewable": 137,
       "high_confidence": 74,
-      "likely_credential_identity": 113,
-      "learning_content_signals": 8,
-      "uncertain_credential_identity": 18
+      "likely_credential_identity": 115,
+      "learning_content_signals": 11,
+      "uncertain_credential_identity": 21
     },
     {
       "organization": "Hack The Box",
       "host": "academy.hackthebox.com",
-      "candidate_records": 364,
+      "candidate_records": 365,
       "reviewable": 122,
       "high_confidence": 23,
       "likely_credential_identity": 33,
-      "learning_content_signals": 240,
+      "learning_content_signals": 241,
       "uncertain_credential_identity": 91
     },
     {
       "organization": "Atlassian",
       "host": "community.atlassian.com",
-      "candidate_records": 194,
+      "candidate_records": 195,
       "reviewable": 101,
       "high_confidence": 70,
       "likely_credential_identity": 85,
-      "learning_content_signals": 105,
+      "learning_content_signals": 106,
       "uncertain_credential_identity": 4
     },
     {
       "organization": "Jira Service Management",
       "host": "community.atlassian.com",
-      "candidate_records": 194,
+      "candidate_records": 195,
       "reviewable": 101,
       "high_confidence": 70,
       "likely_credential_identity": 85,
-      "learning_content_signals": 105,
+      "learning_content_signals": 106,
       "uncertain_credential_identity": 4
     },
     {
@@ -145,11 +145,11 @@
     {
       "organization": "Coursera",
       "host": "www.coursera.org",
-      "candidate_records": 102,
+      "candidate_records": 103,
       "reviewable": 66,
       "high_confidence": 19,
-      "likely_credential_identity": 52,
-      "learning_content_signals": 46,
+      "likely_credential_identity": 54,
+      "learning_content_signals": 45,
       "uncertain_credential_identity": 4
     },
     {
@@ -163,6 +163,16 @@
       "uncertain_credential_identity": 29
     },
     {
+      "organization": "Fortinet",
+      "host": "www.fortinet.com",
+      "candidate_records": 501,
+      "reviewable": 60,
+      "high_confidence": 2,
+      "likely_credential_identity": 23,
+      "learning_content_signals": 442,
+      "uncertain_credential_identity": 36
+    },
+    {
       "organization": "Juniper Networks",
       "host": "networking-training.hpe.com",
       "candidate_records": 66,
@@ -173,23 +183,13 @@
       "uncertain_credential_identity": 53
     },
     {
-      "organization": "RЭД СОФТ",
-      "host": "education.red-soft.ru",
-      "candidate_records": 124,
-      "reviewable": 56,
-      "high_confidence": 0,
-      "likely_credential_identity": 0,
-      "learning_content_signals": 67,
-      "uncertain_credential_identity": 57
-    },
-    {
       "organization": "Splunk",
       "host": "www.splunk.com",
-      "candidate_records": 279,
+      "candidate_records": 278,
       "reviewable": 55,
       "high_confidence": 0,
       "likely_credential_identity": 64,
-      "learning_content_signals": 199,
+      "learning_content_signals": 198,
       "uncertain_credential_identity": 16
     },
     {
@@ -205,11 +205,11 @@
     {
       "organization": "ITU Academy",
       "host": "academy.itu.int",
-      "candidate_records": 125,
+      "candidate_records": 126,
       "reviewable": 51,
       "high_confidence": 0,
       "likely_credential_identity": 0,
-      "learning_content_signals": 74,
+      "learning_content_signals": 75,
       "uncertain_credential_identity": 51
     },
     {
@@ -223,23 +223,13 @@
       "uncertain_credential_identity": 35
     },
     {
-      "organization": "Fortinet",
-      "host": "www.fortinet.com",
-      "candidate_records": 327,
-      "reviewable": 50,
-      "high_confidence": 2,
-      "likely_credential_identity": 23,
-      "learning_content_signals": 278,
-      "uncertain_credential_identity": 26
-    },
-    {
       "organization": "NVIDIA",
       "host": "www.nvidia.com",
-      "candidate_records": 269,
+      "candidate_records": 267,
       "reviewable": 46,
       "high_confidence": 0,
       "likely_credential_identity": 62,
-      "learning_content_signals": 203,
+      "learning_content_signals": 201,
       "uncertain_credential_identity": 4
     },
     {
@@ -263,16 +253,6 @@
       "uncertain_credential_identity": 0
     },
     {
-      "organization": "ISACA",
-      "host": "www.isaca.org",
-      "candidate_records": 82,
-      "reviewable": 43,
-      "high_confidence": 2,
-      "likely_credential_identity": 30,
-      "learning_content_signals": 48,
-      "uncertain_credential_identity": 4
-    },
-    {
       "organization": "ETSI",
       "host": "www.etsi.org",
       "candidate_records": 57,
@@ -281,16 +261,6 @@
       "likely_credential_identity": 2,
       "learning_content_signals": 16,
       "uncertain_credential_identity": 39
-    },
-    {
-      "organization": "FutureLearn",
-      "host": "www.futurelearn.com",
-      "candidate_records": 180,
-      "reviewable": 40,
-      "high_confidence": 5,
-      "likely_credential_identity": 17,
-      "learning_content_signals": 152,
-      "uncertain_credential_identity": 11
     },
     {
       "organization": "Dassault Systèmes",
@@ -303,24 +273,24 @@
       "uncertain_credential_identity": 37
     },
     {
-      "organization": "Class Central",
-      "host": "www.classcentral.com",
-      "candidate_records": 107,
-      "reviewable": 32,
-      "high_confidence": 12,
-      "likely_credential_identity": 5,
-      "learning_content_signals": 78,
-      "uncertain_credential_identity": 24
-    },
-    {
       "organization": "Red Hat",
       "host": "www.redhat.com",
-      "candidate_records": 234,
+      "candidate_records": 231,
       "reviewable": 32,
       "high_confidence": 0,
-      "likely_credential_identity": 42,
-      "learning_content_signals": 182,
+      "likely_credential_identity": 41,
+      "learning_content_signals": 180,
       "uncertain_credential_identity": 10
+    },
+    {
+      "organization": "PagerDuty",
+      "host": "www.pagerduty.com",
+      "candidate_records": 44,
+      "reviewable": 31,
+      "high_confidence": 14,
+      "likely_credential_identity": 7,
+      "learning_content_signals": 17,
+      "uncertain_credential_identity": 20
     },
     {
       "organization": "JetBrains Academy",
@@ -333,14 +303,14 @@
       "uncertain_credential_identity": 21
     },
     {
-      "organization": "PagerDuty",
-      "host": "www.pagerduty.com",
-      "candidate_records": 42,
+      "organization": "Snowflake",
+      "host": "learn.snowflake.com",
+      "candidate_records": 215,
       "reviewable": 30,
       "high_confidence": 14,
-      "likely_credential_identity": 7,
-      "learning_content_signals": 16,
-      "uncertain_credential_identity": 19
+      "likely_credential_identity": 19,
+      "learning_content_signals": 195,
+      "uncertain_credential_identity": 1
     },
     {
       "organization": "USGS",
@@ -353,26 +323,6 @@
       "uncertain_credential_identity": 30
     },
     {
-      "organization": "Snowflake",
-      "host": "learn.snowflake.com",
-      "candidate_records": 214,
-      "reviewable": 29,
-      "high_confidence": 13,
-      "likely_credential_identity": 18,
-      "learning_content_signals": 195,
-      "uncertain_credential_identity": 1
-    },
-    {
-      "organization": "OpenAI Academy",
-      "host": "academy.openai.com",
-      "candidate_records": 38,
-      "reviewable": 29,
-      "high_confidence": 0,
-      "likely_credential_identity": 0,
-      "learning_content_signals": 9,
-      "uncertain_credential_identity": 29
-    },
-    {
       "organization": "Kubernetes",
       "host": "kubernetes.io",
       "candidate_records": 64,
@@ -383,16 +333,6 @@
       "uncertain_credential_identity": 0
     },
     {
-      "organization": "ISC2",
-      "host": "www.isc2.org",
-      "candidate_records": 26,
-      "reviewable": 26,
-      "high_confidence": 15,
-      "likely_credential_identity": 25,
-      "learning_content_signals": 0,
-      "uncertain_credential_identity": 1
-    },
-    {
       "organization": "NI",
       "host": "www.ni.com",
       "candidate_records": 39,
@@ -401,6 +341,16 @@
       "likely_credential_identity": 4,
       "learning_content_signals": 19,
       "uncertain_credential_identity": 16
+    },
+    {
+      "organization": "ISACA",
+      "host": "www.isaca.org",
+      "candidate_records": 63,
+      "reviewable": 25,
+      "high_confidence": 3,
+      "likely_credential_identity": 21,
+      "learning_content_signals": 39,
+      "uncertain_credential_identity": 3
     },
     {
       "organization": "Raspberry Pi Foundation",
@@ -415,12 +365,42 @@
     {
       "organization": "MIT OpenCourseWare",
       "host": "ocw.mit.edu",
-      "candidate_records": 127,
+      "candidate_records": 126,
       "reviewable": 21,
       "high_confidence": 1,
       "likely_credential_identity": 9,
-      "learning_content_signals": 99,
+      "learning_content_signals": 98,
       "uncertain_credential_identity": 19
+    },
+    {
+      "organization": "JFrog",
+      "host": "academy.jfrog.com",
+      "candidate_records": 42,
+      "reviewable": 21,
+      "high_confidence": 0,
+      "likely_credential_identity": 5,
+      "learning_content_signals": 23,
+      "uncertain_credential_identity": 14
+    },
+    {
+      "organization": "JFrog Academy",
+      "host": "academy.jfrog.com",
+      "candidate_records": 42,
+      "reviewable": 21,
+      "high_confidence": 0,
+      "likely_credential_identity": 5,
+      "learning_content_signals": 23,
+      "uncertain_credential_identity": 14
+    },
+    {
+      "organization": "OpenAI Academy",
+      "host": "academy.openai.com",
+      "candidate_records": 28,
+      "reviewable": 21,
+      "high_confidence": 0,
+      "likely_credential_identity": 0,
+      "learning_content_signals": 6,
+      "uncertain_credential_identity": 22
     },
     {
       "organization": "FAO eLearning Academy",
@@ -443,24 +423,14 @@
       "uncertain_credential_identity": 2
     },
     {
-      "organization": "JFrog",
-      "host": "academy.jfrog.com",
-      "candidate_records": 39,
-      "reviewable": 18,
-      "high_confidence": 0,
+      "organization": "Datadog",
+      "host": "learn.datadoghq.com",
+      "candidate_records": 45,
+      "reviewable": 17,
+      "high_confidence": 4,
       "likely_credential_identity": 5,
-      "learning_content_signals": 23,
-      "uncertain_credential_identity": 11
-    },
-    {
-      "organization": "JFrog Academy",
-      "host": "academy.jfrog.com",
-      "candidate_records": 39,
-      "reviewable": 18,
-      "high_confidence": 0,
-      "likely_credential_identity": 5,
-      "learning_content_signals": 23,
-      "uncertain_credential_identity": 11
+      "learning_content_signals": 39,
+      "uncertain_credential_identity": 1
     },
     {
       "organization": "Linux Professional Institute",
@@ -523,16 +493,6 @@
       "uncertain_credential_identity": 1
     },
     {
-      "organization": "ISC2 Learning",
-      "host": "www.isc2.org",
-      "candidate_records": 94,
-      "reviewable": 12,
-      "high_confidence": 0,
-      "likely_credential_identity": 15,
-      "learning_content_signals": 78,
-      "uncertain_credential_identity": 1
-    },
-    {
       "organization": "EIT Manufacturing",
       "host": "www.eit.europa.eu",
       "candidate_records": 11,
@@ -561,6 +521,16 @@
       "likely_credential_identity": 15,
       "learning_content_signals": 88,
       "uncertain_credential_identity": 1
+    },
+    {
+      "organization": "DeepLearning.AI",
+      "host": "www.deeplearning.ai",
+      "candidate_records": 70,
+      "reviewable": 8,
+      "high_confidence": 4,
+      "likely_credential_identity": 4,
+      "learning_content_signals": 66,
+      "uncertain_credential_identity": 0
     },
     {
       "organization": "EIT Climate-KIC",
@@ -601,16 +571,6 @@
       "likely_credential_identity": 5,
       "learning_content_signals": 1,
       "uncertain_credential_identity": 0
-    },
-    {
-      "organization": "OpenEDX",
-      "host": "openedx.org",
-      "candidate_records": 6,
-      "reviewable": 6,
-      "high_confidence": 2,
-      "likely_credential_identity": 0,
-      "learning_content_signals": 0,
-      "uncertain_credential_identity": 6
     },
     {
       "organization": "Power BI / Microsoft",
@@ -743,16 +703,6 @@
       "uncertain_credential_identity": 0
     },
     {
-      "organization": "EIT Digital",
-      "host": "28digital.eu",
-      "candidate_records": 2,
-      "reviewable": 2,
-      "high_confidence": 1,
-      "likely_credential_identity": 0,
-      "learning_content_signals": 1,
-      "uncertain_credential_identity": 1
-    },
-    {
       "organization": "KNIME",
       "host": "www.knime.com",
       "candidate_records": 2,
@@ -765,20 +715,20 @@
     {
       "organization": "Linux Foundation",
       "host": "training.linuxfoundation.org",
-      "candidate_records": 304,
+      "candidate_records": 303,
       "reviewable": 2,
       "high_confidence": 0,
-      "likely_credential_identity": 13,
+      "likely_credential_identity": 12,
       "learning_content_signals": 291,
       "uncertain_credential_identity": 0
     },
     {
       "organization": "Linux Foundation Training",
       "host": "training.linuxfoundation.org",
-      "candidate_records": 304,
+      "candidate_records": 303,
       "reviewable": 2,
       "high_confidence": 0,
-      "likely_credential_identity": 13,
+      "likely_credential_identity": 12,
       "learning_content_signals": 291,
       "uncertain_credential_identity": 0
     },
@@ -893,6 +843,16 @@
       "uncertain_credential_identity": 0
     },
     {
+      "organization": "EIT Digital",
+      "host": "28digital.eu",
+      "candidate_records": 1,
+      "reviewable": 1,
+      "high_confidence": 0,
+      "likely_credential_identity": 0,
+      "learning_content_signals": 1,
+      "uncertain_credential_identity": 0
+    },
+    {
       "organization": "Google Cloud",
       "host": "www.skills.google",
       "candidate_records": 1,
@@ -925,11 +885,11 @@
     {
       "organization": "Открытое образование",
       "host": "openedu.ru",
-      "candidate_records": 174,
+      "candidate_records": 231,
       "reviewable": 0,
       "high_confidence": 0,
       "likely_credential_identity": 0,
-      "learning_content_signals": 174,
+      "learning_content_signals": 231,
       "uncertain_credential_identity": 0
     },
     {
@@ -983,6 +943,16 @@
       "uncertain_credential_identity": 0
     },
     {
+      "organization": "GSMA",
+      "host": "www.gsma.com",
+      "candidate_records": 2,
+      "reviewable": 0,
+      "high_confidence": 0,
+      "likely_credential_identity": 0,
+      "learning_content_signals": 2,
+      "uncertain_credential_identity": 0
+    },
+    {
       "organization": "Dassault Aviation",
       "host": "www.dassault-aviation.com",
       "candidate_records": 1,
@@ -1005,6 +975,26 @@
     {
       "organization": "OWASP",
       "host": "owasp.org",
+      "candidate_records": 1,
+      "reviewable": 0,
+      "high_confidence": 0,
+      "likely_credential_identity": 0,
+      "learning_content_signals": 1,
+      "uncertain_credential_identity": 0
+    },
+    {
+      "organization": "OWASP Foundation",
+      "host": "owasp.org",
+      "candidate_records": 1,
+      "reviewable": 0,
+      "high_confidence": 0,
+      "likely_credential_identity": 0,
+      "learning_content_signals": 1,
+      "uncertain_credential_identity": 0
+    },
+    {
+      "organization": "Prometheus",
+      "host": "prometheus.io",
       "candidate_records": 1,
       "reviewable": 0,
       "high_confidence": 0,
@@ -1208,12 +1198,12 @@
       "score": 10,
       "tier": "high-confidence review candidate",
       "triage": "likely credential identity",
-      "organization": "FutureLearn",
-      "name": "AWS AI Business Strategist, Professional Certificate",
+      "organization": "Datadog",
+      "name": "Certification Exam Preparation",
       "evidence": "official-page-extraction",
       "method": "heading",
-      "url": "https://www.futurelearn.com/",
-      "source": "https://www.futurelearn.com/",
+      "url": "https://learn.datadoghq.com/",
+      "source": "https://learn.datadoghq.com/",
       "reasons": [
         "evidence=official-page-extraction",
         "method=heading",
@@ -3013,25 +3003,6 @@
       "score": 9,
       "tier": "high-confidence review candidate",
       "triage": "likely credential identity",
-      "organization": "Class Central",
-      "name": "TESOL Certificate, Part 1: Teach English Now!",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.classcentral.com/subject/education",
-      "source": "https://www.classcentral.com/subject/education",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
       "organization": "Cloud Security Alliance",
       "name": "Certificate of Cloud Security Knowledge",
       "evidence": "official-page-extraction",
@@ -3525,6 +3496,44 @@
       "score": 9,
       "tier": "high-confidence review candidate",
       "triage": "likely credential identity",
+      "organization": "Datadog",
+      "name": "Certification Preparation",
+      "evidence": "official-page-extraction",
+      "method": "heading",
+      "url": "https://learn.datadoghq.com/pages/certification",
+      "source": "https://learn.datadoghq.com/pages/certification",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "method=heading",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 9,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
+      "organization": "Datadog",
+      "name": "Datadog Certification",
+      "evidence": "official-page-extraction",
+      "method": "heading",
+      "url": "https://learn.datadoghq.com/pages/certification",
+      "source": "https://learn.datadoghq.com/pages/certification",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "method=heading",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 9,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
       "organization": "DigitalOcean",
       "name": "Agents in Production, Part 3: Let Your AI Support Agent Send Replies, Without Giving It the Credential",
       "evidence": "official-page-extraction",
@@ -3942,26 +3951,6 @@
       "score": 9,
       "tier": "high-confidence review candidate",
       "triage": "likely credential identity",
-      "organization": "FutureLearn",
-      "name": "Digital Badges and Credentials: Making Skills Visible",
-      "evidence": "official-page-extraction",
-      "method": "jsonld",
-      "url": "https://www.futurelearn.com/courses/digital-badges-and-credentials-making-skills-visible",
-      "source": "https://www.futurelearn.com/courses/digital-badges-and-credentials-making-skills-visible",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=jsonld",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title",
-        "learning-content URL pattern"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
       "organization": "Hack The Box",
       "name": "Credential Access Tradecraft Analysis",
       "evidence": "official-page-extraction",
@@ -4229,7 +4218,7 @@
       "tier": "high-confidence review candidate",
       "triage": "likely credential identity",
       "organization": "ISACA",
-      "name": "Important Notice for Exam and Exam Prep Purchasers",
+      "name": "Which credential is right for me?",
       "evidence": "official-page-extraction",
       "method": "heading",
       "url": "https://www.isaca.org/credentialing",
@@ -4247,278 +4236,12 @@
       "score": 9,
       "tier": "high-confidence review candidate",
       "triage": "likely credential identity",
-      "organization": "ISC2",
-      "name": "CC – Certified in Cybersecurity",
+      "organization": "ISACA",
+      "name": "Why earn an ISACA credential?",
       "evidence": "official-page-extraction",
       "method": "heading",
-      "url": "https://www.isc2.org/certifications",
-      "source": "https://www.isc2.org/certifications",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "ISC2",
-      "name": "CCSP – Certified Cloud Security Professional",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.isc2.org/certifications",
-      "source": "https://www.isc2.org/certifications",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "ISC2",
-      "name": "Certified Cloud Security Professional (CCSP)",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.isc2.org/certifications",
-      "source": "https://www.isc2.org/certifications",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "ISC2",
-      "name": "Certified in Cybersecurity (CC)",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.isc2.org/certifications",
-      "source": "https://www.isc2.org/certifications",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "ISC2",
-      "name": "Certified in Governance, Risk and Compliance (CGRC)",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.isc2.org/certifications",
-      "source": "https://www.isc2.org/certifications",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "ISC2",
-      "name": "Certified Information Systems Security Professional (CISSP)",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.isc2.org/certifications",
-      "source": "https://www.isc2.org/certifications",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "ISC2",
-      "name": "Certified Secure Software Lifecycle Professional (CSSLP)",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.isc2.org/certifications",
-      "source": "https://www.isc2.org/certifications",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "ISC2",
-      "name": "CGRC – Governance, Risk and Compliance Certification",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.isc2.org/certifications",
-      "source": "https://www.isc2.org/certifications",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "ISC2",
-      "name": "CISSP - Certified Information Systems Security Professional",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.isc2.org/certifications",
-      "source": "https://www.isc2.org/certifications",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "ISC2",
-      "name": "CSSLP – Certified Secure Software Lifecycle Professional",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.isc2.org/certifications",
-      "source": "https://www.isc2.org/certifications",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "ISC2",
-      "name": "Global Median Salaries* by ISC2 Certification",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.isc2.org/certifications",
-      "source": "https://www.isc2.org/certifications",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "ISC2",
-      "name": "New AI Security Certification Under Development",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.isc2.org/certifications",
-      "source": "https://www.isc2.org/certifications",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "ISC2",
-      "name": "SSCP – Systems Security Certified Practitioner",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.isc2.org/certifications",
-      "source": "https://www.isc2.org/certifications",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "ISC2",
-      "name": "Systems Security Certified Practitioner (SSCP)",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.isc2.org/certifications",
-      "source": "https://www.isc2.org/certifications",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 9,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "ISC2",
-      "name": "YOUR EXAM-DAY EDGE",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.isc2.org/certifications",
-      "source": "https://www.isc2.org/certifications",
+      "url": "https://www.isaca.org/credentialing",
+      "source": "https://www.isaca.org/credentialing",
       "reasons": [
         "evidence=official-page-extraction",
         "method=heading",
@@ -6588,8 +6311,8 @@
       "name": "Buy your BSCP exam",
       "evidence": "official-page-extraction",
       "method": "heading",
-      "url": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
-      "source": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
+      "url": "https://portswigger.net/web-security/certification/frequently-asked-questions",
+      "source": "https://portswigger.net/web-security/certification/frequently-asked-questions",
       "reasons": [
         "evidence=official-page-extraction",
         "method=heading",
@@ -6607,8 +6330,8 @@
       "name": "Buy your BSCP exam",
       "evidence": "official-page-extraction",
       "method": "heading",
-      "url": "https://portswigger.net/web-security/certification/frequently-asked-questions",
-      "source": "https://portswigger.net/web-security/certification/frequently-asked-questions",
+      "url": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
+      "source": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
       "reasons": [
         "evidence=official-page-extraction",
         "method=heading",
@@ -6930,8 +6653,8 @@
       "name": "Get Burp Suite Certified for",
       "evidence": "official-page-extraction",
       "method": "heading",
-      "url": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
-      "source": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
+      "url": "https://portswigger.net/web-security/certification/frequently-asked-questions",
+      "source": "https://portswigger.net/web-security/certification/frequently-asked-questions",
       "reasons": [
         "evidence=official-page-extraction",
         "method=heading",
@@ -6949,8 +6672,8 @@
       "name": "Get Burp Suite Certified for",
       "evidence": "official-page-extraction",
       "method": "heading",
-      "url": "https://portswigger.net/web-security/certification/frequently-asked-questions",
-      "source": "https://portswigger.net/web-security/certification/frequently-asked-questions",
+      "url": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
+      "source": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
       "reasons": [
         "evidence=official-page-extraction",
         "method=heading",
@@ -7101,8 +6824,8 @@
       "name": "How the exam works",
       "evidence": "official-page-extraction",
       "method": "heading",
-      "url": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
-      "source": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
+      "url": "https://portswigger.net/web-security/certification/frequently-asked-questions",
+      "source": "https://portswigger.net/web-security/certification/frequently-asked-questions",
       "reasons": [
         "evidence=official-page-extraction",
         "method=heading",
@@ -7120,8 +6843,8 @@
       "name": "How the exam works",
       "evidence": "official-page-extraction",
       "method": "heading",
-      "url": "https://portswigger.net/web-security/certification/frequently-asked-questions",
-      "source": "https://portswigger.net/web-security/certification/frequently-asked-questions",
+      "url": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
+      "source": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
       "reasons": [
         "evidence=official-page-extraction",
         "method=heading",
@@ -7329,8 +7052,8 @@
       "name": "Take the practice exam",
       "evidence": "official-page-extraction",
       "method": "heading",
-      "url": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
-      "source": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
+      "url": "https://portswigger.net/web-security/certification/frequently-asked-questions",
+      "source": "https://portswigger.net/web-security/certification/frequently-asked-questions",
       "reasons": [
         "evidence=official-page-extraction",
         "method=heading",
@@ -7348,8 +7071,8 @@
       "name": "Take the practice exam",
       "evidence": "official-page-extraction",
       "method": "heading",
-      "url": "https://portswigger.net/web-security/certification/frequently-asked-questions",
-      "source": "https://portswigger.net/web-security/certification/frequently-asked-questions",
+      "url": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
+      "source": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
       "reasons": [
         "evidence=official-page-extraction",
         "method=heading",
@@ -7614,8 +7337,8 @@
       "name": "What the exam involves",
       "evidence": "official-page-extraction",
       "method": "heading",
-      "url": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
-      "source": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
+      "url": "https://portswigger.net/web-security/certification/frequently-asked-questions",
+      "source": "https://portswigger.net/web-security/certification/frequently-asked-questions",
       "reasons": [
         "evidence=official-page-extraction",
         "method=heading",
@@ -7633,8 +7356,8 @@
       "name": "What the exam involves",
       "evidence": "official-page-extraction",
       "method": "heading",
-      "url": "https://portswigger.net/web-security/certification/frequently-asked-questions",
-      "source": "https://portswigger.net/web-security/certification/frequently-asked-questions",
+      "url": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
+      "source": "https://portswigger.net/web-security/certification/exam-hints-and-guidance",
       "reasons": [
         "evidence=official-page-extraction",
         "method=heading",
@@ -8831,46 +8554,6 @@
       "score": 8,
       "tier": "high-confidence review candidate",
       "triage": "learning-content signal",
-      "organization": "Class Central",
-      "name": "Certified Trainer Course",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.classcentral.com/subject/education",
-      "source": "https://www.classcentral.com/subject/education",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title",
-        "learning-content language in title"
-      ]
-    },
-    {
-      "score": 8,
-      "tier": "high-confidence review candidate",
-      "triage": "learning-content signal",
-      "organization": "Class Central",
-      "name": "Education & Teaching Courses and Certifications",
-      "evidence": "official-page-extraction",
-      "method": "heading",
-      "url": "https://www.classcentral.com/subject/education",
-      "source": "https://www.classcentral.com/subject/education",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "method=heading",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title",
-        "learning-content language in title"
-      ]
-    },
-    {
-      "score": 8,
-      "tier": "high-confidence review candidate",
-      "triage": "learning-content signal",
       "organization": "Cloud Security Alliance",
       "name": "Certificate of Cloud Security Knowledge - Plus Course",
       "evidence": "official-page-extraction",
@@ -9071,8 +8754,28 @@
       "score": 8,
       "tier": "high-confidence review candidate",
       "triage": "learning-content signal",
+      "organization": "Datadog",
+      "name": "Cloud SIEM for AWS Certification Learning Path",
+      "evidence": "official-page-extraction",
+      "method": "heading",
+      "url": "https://learn.datadoghq.com/pages/certification",
+      "source": "https://learn.datadoghq.com/pages/certification",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "method=heading",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title",
+        "learning-content language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "learning-content signal",
       "organization": "edX",
-      "name": "Professional Certificate 120-hour TEFL Certification TEFL Org 5 courses 10 months to complete Intermediate level Part of",
+      "name": "Professional Certificate 120-hour TEFL Certification TEFL Org 5 courses 10 months to complete Intermediate level",
       "evidence": "official-page-extraction",
       "method": "anchor",
       "url": "https://www.edx.org/certificates/professional-certificate/tefl-org-120-hour-tefl-certification",
@@ -10162,6 +9865,78 @@
       "score": 8,
       "tier": "high-confidence review candidate",
       "triage": "likely credential identity",
+      "organization": "DeepLearning.AI",
+      "name": "Professional Certificate",
+      "evidence": "official-page-extraction",
+      "method": "anchor",
+      "url": "https://www.deeplearning.ai/specializations/machine-learning",
+      "source": "https://www.deeplearning.ai/courses",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
+      "organization": "DeepLearning.AI",
+      "name": "Professional Certificate",
+      "evidence": "official-page-extraction",
+      "method": "anchor",
+      "url": "https://www.deeplearning.ai/specializations/deep-learning",
+      "source": "https://www.deeplearning.ai/courses",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
+      "organization": "DeepLearning.AI",
+      "name": "Professional Certificate",
+      "evidence": "official-page-extraction",
+      "method": "anchor",
+      "url": "https://www.deeplearning.ai/specializations/mathematics-for-machine-learning-and-data-science",
+      "source": "https://www.deeplearning.ai/courses",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
+      "organization": "DeepLearning.AI",
+      "name": "Professional Certificate",
+      "evidence": "official-page-extraction",
+      "method": "anchor",
+      "url": "https://www.deeplearning.ai/specializations/data-analytics",
+      "source": "https://www.deeplearning.ai/courses",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
       "organization": "edX",
       "name": "Basic Spanish Professional Certificate",
       "evidence": "official-page-extraction",
@@ -10222,24 +9997,6 @@
       "method": "anchor",
       "url": "https://elearning.fao.org/mod/page/view.php?id=6539",
       "source": "https://elearning.fao.org/",
-      "reasons": [
-        "evidence=official-page-extraction",
-        "official URL present",
-        "source page present",
-        "specific credential name",
-        "credential language in title"
-      ]
-    },
-    {
-      "score": 8,
-      "tier": "high-confidence review candidate",
-      "triage": "likely credential identity",
-      "organization": "FutureLearn",
-      "name": "Forecasting in Business and Economics Master the tools and methods of time series forecasting to predict and analyse trends in business and economic contexts. microcredential",
-      "evidence": "official-page-extraction",
-      "method": "anchor",
-      "url": "https://www.futurelearn.com/microcredentials/forecasting-in-business-and-economics",
-      "source": "https://www.futurelearn.com/",
       "reasons": [
         "evidence=official-page-extraction",
         "official URL present",
@@ -10480,6 +10237,222 @@
         "source page present",
         "specific credential name",
         "credential language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
+      "organization": "Neo4j",
+      "name": "Neo4j certification exam",
+      "evidence": "official-page-extraction",
+      "method": "anchor",
+      "url": "https://graphacademy.neo4j.com/certifications",
+      "source": "https://graphacademy.neo4j.com/courses",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
+      "organization": "PortSwigger",
+      "name": "Purchase your Burp Suite Certified Practitioner exam now",
+      "evidence": "official-page-extraction",
+      "method": "anchor",
+      "url": "https://portswigger.net/buy/certification",
+      "source": "https://portswigger.net/web-security/certification/how-it-works",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
+      "organization": "PortSwigger",
+      "name": "Verify your certification and view your certificate",
+      "evidence": "official-page-extraction",
+      "method": "anchor",
+      "url": "https://portswigger.net/web-security/certification/verify-your-certification",
+      "source": "https://portswigger.net/web-security/certification",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
+      "organization": "Power BI / Microsoft",
+      "name": "Microsoft Certified: Data Analyst Associate certification",
+      "evidence": "official-page-extraction",
+      "method": "anchor",
+      "url": "https://learn.microsoft.com/en-us/certifications/data-analyst-associate/?azure-portal=true",
+      "source": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
+      "organization": "Power BI / Microsoft",
+      "name": "Microsoft Certified: Data Analyst Associate certification",
+      "evidence": "official-page-extraction",
+      "method": "anchor",
+      "url": "https://learn.microsoft.com/en-us/certifications/data-analyst-associate/",
+      "source": "https://learn.microsoft.com/en-us/training/paths/model-data-power-bi/",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
+      "organization": "Power BI / Microsoft",
+      "name": "Take the certification practice assessment",
+      "evidence": "official-page-extraction",
+      "method": "anchor",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/practice/assessment?assessment-type=practice&assessmentId=48&practice-assessment-type=certification",
+      "source": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
+      "organization": "Snowflake",
+      "name": "Certification GES-C02 SnowProÂ® Specialty: Gen AI (GES-C02) The SnowProÂ® Specialty: Gen AI Certification Exam will va... Learn More",
+      "evidence": "official-page-extraction",
+      "method": "anchor",
+      "url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C02/",
+      "source": "https://learn.snowflake.com/en/",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
+      "organization": "Snowflake",
+      "name": "Certification GES-C03 SnowProÂ® Specialty: Gen AI (GES-C03) The SnowProÂ® Specialty: Gen AI Certification Exam will va... Learn More",
+      "evidence": "official-page-extraction",
+      "method": "anchor",
+      "url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C03/",
+      "source": "https://learn.snowflake.com/en/",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "likely credential identity",
+      "organization": "Snowflake",
+      "name": "Certification NAS-C02 SnowProÂ® Specialty: Native Apps (Retiring January 31, 2027) TheÂ SnowProÂ® Specialty: Native Apps Certification Exam wi... Learn More",
+      "evidence": "official-page-extraction",
+      "method": "anchor",
+      "url": "https://learn.snowflake.com/en/certifications/snowpro-nativeapps-c02/",
+      "source": "https://learn.snowflake.com/en/",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "official URL present",
+        "source page present",
+        "specific credential name",
+        "credential language in title"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "uncertain credential identity",
+      "organization": "Altium",
+      "name": "Altium Education Programs",
+      "evidence": "official-page-extraction",
+      "method": "heading",
+      "url": "https://www.altium.com/education",
+      "source": "https://www.altium.com/education",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "method=heading",
+        "official URL present",
+        "source page present",
+        "specific credential name"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "uncertain credential identity",
+      "organization": "Altium",
+      "name": "See What Altium Education Programs Can Do for You",
+      "evidence": "official-page-extraction",
+      "method": "heading",
+      "url": "https://www.altium.com/education",
+      "source": "https://www.altium.com/education",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "method=heading",
+        "official URL present",
+        "source page present",
+        "specific credential name"
+      ]
+    },
+    {
+      "score": 8,
+      "tier": "high-confidence review candidate",
+      "triage": "uncertain credential identity",
+      "organization": "Altium",
+      "name": "Thank you for enrolling in Altium’s Free Student License and Education Curriculum.",
+      "evidence": "official-page-extraction",
+      "method": "heading",
+      "url": "https://www.altium.com/education/students",
+      "source": "https://www.altium.com/education/students",
+      "reasons": [
+        "evidence=official-page-extraction",
+        "method=heading",
+        "official URL present",
+        "source page present",
+        "specific credential name"
       ]
     }
   ]

@@ -1,9 +1,17 @@
 {
   "index_version": "1.1",
   "project": "OpenCertAtlas",
-  "generated_at_utc": "2026-12-14T19:31:02.649795+00:00",
-  "snapshot_count": 24,
+  "generated_at_utc": "2026-12-21T11:47:04.214252+00:00",
+  "snapshot_count": 25,
   "snapshots": [
+    {
+      "snapshot": "status/releases/20261221T114704Z-38c959e79807.json",
+      "generated_at_utc": "2026-12-21T11:47:04.160476+00:00",
+      "build_trigger_sha": "38c959e798073e968ec7dd062b232a1f9a8e523e",
+      "catalog_records": 9200,
+      "verified_free_core": 0,
+      "candidates": 9119
+    },
     {
       "snapshot": "status/releases/20261214T193102Z-a755593056eb.json",
       "generated_at_utc": "2026-12-14T19:31:02.592310+00:00",
